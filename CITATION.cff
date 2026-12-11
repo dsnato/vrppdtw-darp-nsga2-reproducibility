@@ -3,6 +3,7 @@ message: "If you use this software or data, please cite the associated article (
 title: "Reproducibility package: Multiobjective Optimization for VRPPDTW/DARP: Validation on Cordeau Instances and an Applied UFRPE Campus Study"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25107524"
 date-released: "2026-12-11"
 license: MIT
 authors:
