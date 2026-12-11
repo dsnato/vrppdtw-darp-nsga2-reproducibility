@@ -1,0 +1,9 @@
+# Only for the exact models (Sections "Distance-Only Exact Reference" and "Exact Distance--Inconvenience Fronts").
+# The scripts add experiments/ieee_access_readiness_review/solver_deps (HiGHS, PuLP) and .../scip_deps (SCIP)
+# to sys.path. Install them there with, for example:
+#   python -m pip install --target experiments/ieee_access_readiness_review/solver_deps highspy==1.16.0 pulp==3.3.2 numpy==2.5.5
+#   python -m pip install --target experiments/ieee_access_readiness_review/scip_deps pyscipopt==6.3.0 numpy==2.5.5
+highspy==1.16.0
+pulp==3.3.2
+pyscipopt==6.3.0
+numpy==2.5.5

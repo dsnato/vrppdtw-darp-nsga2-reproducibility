@@ -1,0 +1,21 @@
+{
+  "status": "optimal",
+  "warm_start_feasible_in_model": true,
+  "warm_start_stored": true,
+  "solver_wall_seconds": 58.42193349999434,
+  "process_cpu_seconds": 53.4375,
+  "scip_version": "10.0.2",
+  "pyscipopt_version": "6.3.0",
+  "time_limit_seconds": 60,
+  "solution_count": 1,
+  "reported_objective": 13.859999999999998,
+  "reported_lower_bound": 13.859999999999998,
+  "reported_gap": 0.0,
+  "mps_sha256": "c200d741734002680b673d8daecd8daae814cba5ccaed511f1f317acfaf4a99c",
+  "matrix_sha256": "aa3553691f48bfb307b02b7ddc345730d73070fa3b7df49333e74327c5d56549",
+  "warm_start_sha256": "cb520a92f04f5ca7b08930052007ff09b3a62490b77a26ede1efcb962e295a88",
+  "note": "SCIP evaluates the same MPS, not an independently derived model; bounds are solver-reported.",
+  "independent_incumbent_feasible": true,
+  "independent_distance": 13.86,
+  "objective_matches_audit": true
+}

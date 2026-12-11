@@ -1,0 +1,12 @@
+inicio 09/12/2026 19:02:43,80 
+{"planned": 93, "complete": 0, "to_run": 93, "incomplete_dirs": [], "pinned_cpus": [0, 2, 4, 6, 8, 10]}
+nsga2 b2-16 42001 cpu10 ok 0.02h
+nsga2 a2-16 42001 cpu8 ok 0.08h
+nsga2 a2-16 42002 cpu8 FAILED rc=3221225794 0.08h
+nsga2 v9_ufrpe 42001 cpu6 ok 0.09h
+nsga2 v9_ufrpe 42002 cpu10 ok 0.11h
+frente a2-16 cpu2 ok 0.63h
+frente b2-16 cpu4 ok 0.65h
+frente v9_ufrpe cpu0 ok 1.90h
+stopped: child failed: ('nsga2', 'a2-16', 42002)
+fim 09/12/2026 20:56:37,89 exit=0 

@@ -1,0 +1,9 @@
+# Verificação do MPS da v9 com SCIP
+
+Foi instalado PySCIPOpt 6.3.0 com SCIP 10.0.2 em `scip_deps`, separado das dependências HiGHS. O SCIP leu o **mesmo MPS** usado na execução HiGHS reforçada, SHA-256 `c200d741734002680b673d8daecd8daae814cba5ccaed511f1f317acfaf4a99c`, e recebeu como ponto inicial uma solução completa obtida ao fixar a rota de 13,86 km nesse modelo. O SCIP verificou e armazenou o ponto inicial.
+
+Com limite de 60 s e parâmetro de uma thread, o SCIP informou `optimal` em 58,42 s de parede medidos no processo (53,44 s de CPU): objetivo primal 13,8600 km, limite dual 13,8600 km e gap reportado 0%. A candidata extraída foi verificada pelo validador independente: factível e distância 13,8600 km. O log do SCIP registra 234 nós de busca e status ótimo para este MPS. Os dados usados têm hash da matriz `aa3553691f48bfb307b02b7ddc345730d73070fa3b7df49333e74327c5d56549`.
+
+O SCIP e o HiGHS, portanto, reportaram o mesmo ótimo **para o mesmo modelo exportado**. Isso fortalece a verificação da resolução numérica, mas não valida independentemente a formulação, suas hipóteses ou a identidade da matriz histórica. Os tempos não são comparação justa de desempenho: o ponto inicial do SCIP já tinha custo 13,86 km, enquanto o HiGHS original recebeu 16,0409 km.
+
+Na execução foram explicitamente configurados limite de 60 s e uma thread. Os demais parâmetros de tolerância não foram salvos no resumo daquela execução; uma inspeção separada posterior da mesma versão indicou padrões `limits/gap=0`, `limits/absgap=0` e `numerics/feastol=1e-6`, mas isso não substitui registro contemporâneo integral. O script foi atualizado para registrar as opções e hash da extensão em execuções futuras; não houve reexecução para inventar esses metadados. O log e o resumo originais estão preservados nesta pasta.

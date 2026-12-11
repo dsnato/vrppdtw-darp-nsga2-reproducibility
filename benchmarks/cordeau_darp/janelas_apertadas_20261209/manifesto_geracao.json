@@ -1,0 +1,150 @@
+{
+ "rule": "(applied per request i, pickup i, delivery i+n, s = pickup service time, T = direct travel time p->d of the\ninstance's own time matrix):\n  outbound (delivery open):  delivery window = [floor(e_p + s + T), ceil(l_p + s + T) + S]\n  inbound  (pickup open):    pickup window   = [max(0, floor(e_d - s - T) - S), max(0, ceil(l_d - s - T))]\ni.e. the open end receives the tight end's window shifted by service + direct travel, widened by S minutes on the\nouter side only. S = 0 is the strict level, S = 15 the moderate level. Everything else (coordinates, service, demand,\ndepot, header) is copied verbatim. Requests whose both ends are already narrower than the horizon are left unchanged\nand counted. A variant is NOT claimed feasible by construction: feasibility is checked separately.",
+ "generator_sha256": "21136a204989c68ae2c110a94a4842c523cd48c1cc8edc92ad91e2edfe541a2d",
+ "variants": {
+  "a2-16-tw0": {
+   "source": "benchmarks/cordeau_darp/official/a2-16",
+   "source_sha256": "8392678f35b9981149bdc21b98000e7cd2fd7d5fdc1874dc85a6a821b813bbef",
+   "slack_minutes": 0,
+   "stats": {
+    "outbound": 8,
+    "inbound": 8,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "0d2fb348703a1950444f4bcb53f39b7479e3702236ec7ec9299c70e174e246c6"
+  },
+  "a2-16-tw15": {
+   "source": "benchmarks/cordeau_darp/official/a2-16",
+   "source_sha256": "8392678f35b9981149bdc21b98000e7cd2fd7d5fdc1874dc85a6a821b813bbef",
+   "slack_minutes": 15,
+   "stats": {
+    "outbound": 8,
+    "inbound": 8,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "b32159bb32b951a862cffabc122ff4ca0a2a708c6c24c5cd011358cb9a0dbc29"
+  },
+  "a3-24-tw0": {
+   "source": "benchmarks/cordeau_darp/official/a3-24",
+   "source_sha256": "5fada9d873f10a8d00e29ae41275378f1e333b5c59871c44b2cb6a54ecd674d6",
+   "slack_minutes": 0,
+   "stats": {
+    "outbound": 12,
+    "inbound": 12,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "52fbf3f9607fdf2aed3ac5c20508c492960f8370102940d361eec99106959e6b"
+  },
+  "a3-24-tw15": {
+   "source": "benchmarks/cordeau_darp/official/a3-24",
+   "source_sha256": "5fada9d873f10a8d00e29ae41275378f1e333b5c59871c44b2cb6a54ecd674d6",
+   "slack_minutes": 15,
+   "stats": {
+    "outbound": 12,
+    "inbound": 12,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "8a65f522ccf8ee9bdc98f353856cf48517af256cfd1949217802af94881cda2e"
+  },
+  "a4-32-tw0": {
+   "source": "benchmarks/cordeau_darp/official/a4-32",
+   "source_sha256": "e1404356dd5e437f5b6b4964a9a58afe433a49ad592931e82932e3c881413896",
+   "slack_minutes": 0,
+   "stats": {
+    "outbound": 16,
+    "inbound": 16,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "f60c07afdb789d9fd7ee9f3665305fd66e09d988ebde1734d39653be0497bb36"
+  },
+  "a4-32-tw15": {
+   "source": "benchmarks/cordeau_darp/official/a4-32",
+   "source_sha256": "e1404356dd5e437f5b6b4964a9a58afe433a49ad592931e82932e3c881413896",
+   "slack_minutes": 15,
+   "stats": {
+    "outbound": 16,
+    "inbound": 16,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "9cf53abc8645706c835f19b1f5fd06558720c75486a4aa7f7919562a9e4d8ad2"
+  },
+  "b2-16-tw0": {
+   "source": "benchmarks/cordeau_darp/official/b2-16",
+   "source_sha256": "858a23b19251e539730df18027d644ab873809433b85b765d335bb509b9a045f",
+   "slack_minutes": 0,
+   "stats": {
+    "outbound": 8,
+    "inbound": 8,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "e2d29a74ad7334de0ffb88de722be5b75d390952608e2931ae1533cbf4716556"
+  },
+  "b2-16-tw15": {
+   "source": "benchmarks/cordeau_darp/official/b2-16",
+   "source_sha256": "858a23b19251e539730df18027d644ab873809433b85b765d335bb509b9a045f",
+   "slack_minutes": 15,
+   "stats": {
+    "outbound": 8,
+    "inbound": 8,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "1c22779df45ea4585e34822e595aa504991ae6418b15268e3c8bf929ff859e7c"
+  },
+  "b3-24-tw0": {
+   "source": "benchmarks/cordeau_darp/official/b3-24",
+   "source_sha256": "0140e07214c5ba82306a2318ce71ba5d12919070e19faeb3aa934ca20a9bcbf5",
+   "slack_minutes": 0,
+   "stats": {
+    "outbound": 12,
+    "inbound": 12,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "3702259b9fff47abf4322b377f09e7b4d1eef76362ee2b6668b4a0c50bb48b1a"
+  },
+  "b3-24-tw15": {
+   "source": "benchmarks/cordeau_darp/official/b3-24",
+   "source_sha256": "0140e07214c5ba82306a2318ce71ba5d12919070e19faeb3aa934ca20a9bcbf5",
+   "slack_minutes": 15,
+   "stats": {
+    "outbound": 12,
+    "inbound": 12,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "a36ae9d399816fa15f8077c900725affcf55f71399a8b7277df651cfc0b0d1cd"
+  },
+  "b4-32-tw0": {
+   "source": "benchmarks/cordeau_darp/official/b4-32",
+   "source_sha256": "b5dd35c25e948f35a81356047c3e1391339a365ed9f01ad0e537c810735eff3f",
+   "slack_minutes": 0,
+   "stats": {
+    "outbound": 16,
+    "inbound": 16,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "07d0b134dde1884bd8ec916d675fa7474cee3236d609c7e324139da33d77d4cb"
+  },
+  "b4-32-tw15": {
+   "source": "benchmarks/cordeau_darp/official/b4-32",
+   "source_sha256": "b5dd35c25e948f35a81356047c3e1391339a365ed9f01ad0e537c810735eff3f",
+   "slack_minutes": 15,
+   "stats": {
+    "outbound": 16,
+    "inbound": 16,
+    "unchanged": 0,
+    "clipped_at_zero": 0
+   },
+   "sha256": "e1facf76fa9ddbfe2f5405b51933a5e602091bce379935db1d322a161fae2fa9"
+  }
+ }
+}

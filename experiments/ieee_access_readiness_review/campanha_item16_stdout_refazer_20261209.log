@@ -1,0 +1,6 @@
+Wed Dec  9 14:56:59 HPBA 2026
+{"planned": 540, "complete": 539, "to_run": 1, "incomplete_dirs": [], "pinned_cpus": [0, 2, 4, 6, 8, 10]}
+b4-32 nsga3_3d_constraint 42021 cpu0 ok 0.03h
+grid complete
+exit=0
+Wed Dec  9 14:58:45 HPBA 2026

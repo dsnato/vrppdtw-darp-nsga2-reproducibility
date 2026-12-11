@@ -1,0 +1,24 @@
+{
+  "status": "verified_read_only",
+  "runs_checked": 900,
+  "by_method": {
+    "factorial_2d_constraint": 180,
+    "factorial_5d_constraint": 180,
+    "factorial_2d_pareto": 180,
+    "random": 180,
+    "factorial_5d_pareto": 180
+  },
+  "problems": [],
+  "parameter_sets_seen": {
+    "('factorial', 20, 100, 0, 8, False)": 720,
+    "('random', 20, 1000, 100000)": 180
+  },
+  "output_dirs_created": [],
+  "claims_unchanged": true,
+  "master_sha256": "8a579bd847fea02ea073264238d9db4a5173ec84f5376693bcecdb67192415fb",
+  "limitations": [
+    "Preflight checks bytes at check time only (TOCTOU remains).",
+    "No run executed; runtime behaviour, timeout and resources untested at scale.",
+    "Local hashes; not independent preregistration."
+  ]
+}

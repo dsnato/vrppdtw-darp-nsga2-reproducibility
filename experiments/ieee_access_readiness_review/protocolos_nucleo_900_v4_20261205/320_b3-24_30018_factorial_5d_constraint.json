@@ -1,0 +1,123 @@
+{
+  "artifacts": {
+    "bc_ma_darp.py": "d1efc76ea837f2af53a6d7e6819f7267ac6c5a9626ba2ddbe2d8b25f691f2776",
+    "benchmarks/cordeau_darp/official/b3-24": "0140e07214c5ba82306a2318ce71ba5d12919070e19faeb3aa934ca20a9bcbf5",
+    "constraint_handling_variants.py": "c050a0b587df383680b3fb7c47fba9a4fe5465c39707f81533497c11ba3ee296",
+    "decodificador_v3.py": "b8cf955085dbea4b7fb67c1e88bc036c3f6433a5787cc90a0e381c17080f3a46",
+    "experiments/article_vrppdtw/run_ablation_study.py": "1255c0f3641845ef26fe03e684895c75c56ca7d87804d4efc51155ab0e3e712c",
+    "experiments/ieee_access_readiness_review/artifact_integrity_manifest.py": "e56ff0eca016379730339a02b86802acc262f7bac8cd177ca4e5f359c54918b5",
+    "experiments/ieee_access_readiness_review/confirmatory_preflight_guard.py": "a9cf379da1c809525a4693016f13577b6bcb3bbe9eb063dc0eb882606f8ab867",
+    "experiments/ieee_access_readiness_review/especificacao_candidata_nucleo_900_v4_20261205.json": "3c2858730c5f2d9d37a9a65b0d584f0b4f8e9ca2d9e3e9383eb6bdabed354884",
+    "experiments/ieee_access_readiness_review/experimental_attempt_record_v2_20261205.py": "cbcbb794b7411127642308d60f32df85b36050372dbd3226cafc9d11f6379f03",
+    "experiments/ieee_access_readiness_review/experimental_audit_rows_20261205.py": "0c932dbfcae5001e661f30d8bb9038ccace5eecf07887c3844b2dfd093a02627",
+    "experiments/ieee_access_readiness_review/experimental_bound_controller.py": "4be23768335d05044b144c10dca22e6e50c7f40a07c557b5e28b40f352e5565c",
+    "experiments/ieee_access_readiness_review/experimental_canonical_job_controller.py": "6787ae58ff6828f8ea81bd03413c1d4e5de8cf7e4717d16e5285912c56c50927",
+    "experiments/ieee_access_readiness_review/experimental_canonical_reservation.py": "fd79ea19954002e3d9b6208d4211b60889c4ae8f08c18a8706ad074f7014470f",
+    "experiments/ieee_access_readiness_review/experimental_job_claimed_controller.py": "0a9073c772df64917a646b4591932f05634f93f6ab0c9d565e2fcf543662abd6",
+    "experiments/ieee_access_readiness_review/experimental_master_job_controller.py": "2dafe0d53f03546a6cd93c0d3c4fb3946499e71a0a1025da952defc92a892f97",
+    "experiments/ieee_access_readiness_review/experimental_master_manifest.py": "116f4e3d26dda7ad2399171a6a5f18109f271ed111f22a67ef3093d52b599b60",
+    "experiments/ieee_access_readiness_review/experimental_orchestrator_20261205.py": "b2c74c6ab96365b08e3034c181a3b8c964f10b4c52882d1eb1288ece09917044",
+    "experiments/ieee_access_readiness_review/experimental_repetition_job_20261205.py": "309c5310ed90f9a37b30620f467099b6877f66473aa281f918f59982348943ec",
+    "experiments/ieee_access_readiness_review/experimental_repetition_policy_20261205.py": "9ce3af8780ea8d0aef5278086d0190bcdb3f7af9c38a8b3e951b5be9c6480601",
+    "experiments/ieee_access_readiness_review/grade_candidata_900_20261202.json": "71b22c74efeb6e3e1d6763b6be533795c89fe0d3c843e01b4a39c49c0a794873",
+    "experiments/ieee_access_readiness_review/neutral_evaluation_archive.py": "3727e916515b8caefdeb70b714d59938bfbabb905351826320e0ba3cd6e6d64b",
+    "experiments/ieee_access_readiness_review/protocol_freeze.py": "283fe0cbf5f22fc96c80189d86c56b9ca6df774e9d0d28b050c67f51dd42fa7c",
+    "experiments/ieee_access_readiness_review/referencias_propostas_2x2_20261202.json": "1c30e82fe773a001e210eb34dcf7953507a89bdc084bbfb04811366d8a5c2398",
+    "experiments/ieee_access_readiness_review/resume_manifest_preflight.py": "e19e3a5753705c83ed808469228a7c703eb4ab0ff8d9e098d3275e8440bd5701",
+    "experiments/ieee_access_readiness_review/windows_job_pilot/JobPilot.cs": "5cceeb8d78a4302184de610bbfbfe9f3240a285ace81d56059198a53d7067733",
+    "experiments/ieee_access_readiness_review/windows_job_pilot/adapter.py": "c5da6e4d2ff2d3ec34ec56df133a7ed93710af51d3a0d1c818e95e68b2602cea",
+    "experiments/ieee_access_readiness_review/windows_job_pilot/controller_identity.py": "edd9a40cdb308a763e04da8c807b7b441f432fa361f658039fa2b335ab908b77",
+    "experiments/ieee_access_readiness_review/windows_job_pilot/launch_logged.ps1": "2d17d838aff8d6bc189dcc8a39632aab09c26126e75b9647f47202636a02f522",
+    "main.py": "162677353991e305173ce56076b6a3e3b0e764276e40fe7d324ea8f3d1ef18af",
+    "matriz_campus_ufrpe_real.py": "f21b9fa00e35edce338e72a2ab036c28e019d90c352a7f5da870f191e02b6602",
+    "nsga2_constraint_surrogate.py": "8c2b15c662c2eb8ecaec42c2f7f751b1069aa3f0a0dd46961d69134e9516b140",
+    "nsga2_hybrid_alns.py": "7d8af1761a66b2de8415f12f5877313ef704f77b70187bd33e97aa75e79c363d",
+    "nsga2_strong_alns.py": "5b2fa91998f1e12c7fcb58917951108bdb4f0b24010b35815b30b2ad9c4d438c",
+    "nsga2_v6_advanced.py": "a5a391a82b6dc858556fb4ea9b2d3f7f3b8cef8957a03e99612ef138e6d8e2e6",
+    "nsga3_v1.py": "fc5dbbf11c03f324f70b554eac5311a70df013e89ac9eaad597ad4aa02df0894",
+    "src/__init__.py": "0460ed78d02379cf1086f0b372f16908d9d653c0799f0baa04e1ca791a0b4745",
+    "src/feasible_spatial_neighborhood.py": "4c6141c5260531bbe88f5f39367e3b10b2bf5261b1c3b32a307702e181b0c539",
+    "src/frozen_candidate.py": "5528657208997600a7cc1b1f6bfc7aa5b3ef53e2d438a314a647e69d9a439741",
+    "src/incremental_route_feasibility.py": "3ee932e2b712c5f58e4bd024b526f59f82b4c5af11480cab490f46cf74bdc38d",
+    "src/independent_route_validator.py": "46a1114d507de716dcd33e5f87e6cba0cc1b0b0bb65cc6b658bdfa5cba2403a0",
+    "src/instance_readers/__init__.py": "ca06cada22a6c9a25b3ca499934d802dba49205999765005dc7f8e9518e269ab",
+    "src/instance_readers/cordeau_reader.py": "0c6fa3b3bbf1bfec0c990450a3485fdf7f5a1dd6d413a978412796aa48c0b2bd",
+    "src/passenger_service_metrics.py": "32dca4ef05a8343446468efa47e3c26bdff554eba430994cf3a6b7d81455f5f6",
+    "src/prefix_reuse_route_score.py": "039e53db7d093f0691d73fc6bf761ebdfaf9610321c0403e6fd7db5d7bd82795",
+    "src/problem_instance.py": "b0b02dda6337628c3a58121b99a94fbc5a45df1e9c2fac7725be4205757c0a96",
+    "src/route_genome.py": "628ba6f6c9b29374da094188afd0e0daae9fcba95348283ac9b31745bab06be6",
+    "src/route_schedule_optimizer.py": "f24a588a46e16a24f4c48b386881cdbde9c8ff6ef14bd4da494369265519d738",
+    "src/terminal_route_intensifier.py": "23f95a48493ee8761a79565ad244c94503d385b2aac7558f4117cc2b5e17b51c",
+    "src/urgency_spatial_routing.py": "f88ac4b529227d801f49285ace62cdff582eacd280c94dae847958c4d23245bb",
+    "src/vrppdtw_evaluation.py": "9487f79284ab15e23966f4064da4362a98f78628efed8427b8030c5b5695813d",
+    "surrogate_model.py": "b68d6b46584da7e511b392ad60f2b883dd15619b7306fe1d5895200dec7b664b",
+    "test_with_8_vehicles.py": "f1156f8b6a87286733c01d527a19724b23daf2bce15bbe9a168370f09f53b53d",
+    "utilidades.py": "e0befe8237fea08c3159c1e70579c35d58de2c12ade9aa73a3867188283a91c7"
+  },
+  "bounds": {
+    "b3-24": {
+      "lower": [
+        0,
+        0,
+        0
+      ],
+      "reference": [
+        766.9774369631064,
+        1842.637677636561,
+        887.1908896842106
+      ]
+    }
+  },
+  "evaluation_budget": 1000,
+  "instances": [
+    "b3-24"
+  ],
+  "limitations": [
+    "Not a trusted timestamp or proof of independence.",
+    "Only listed artifacts are covered; preserve digest separately.",
+    "Does not lock files or verify semantics, environment, or outputs."
+  ],
+  "methods": [
+    "factorial_5d_constraint"
+  ],
+  "parameters": {
+    "disable_surrogate_prefilter": false,
+    "generations": 100,
+    "local_search_activation_diversity_threshold": 0.6,
+    "local_search_activation_improvement_tolerance": 0.001,
+    "local_search_activation_mode": "always",
+    "local_search_activation_patience": 3,
+    "local_search_activation_warmup_ratio": 0.35,
+    "local_search_attempts": 3,
+    "local_search_max_requests": 0,
+    "local_search_min_requests": 0,
+    "max_archive_size": 100,
+    "output_dir": "C:\\Projetos\\pibic-ufrpe\\experiments\\ieee_access_readiness_review\\campanha_confirmatoria_proposta_20261202\\b3-24\\30018\\factorial_5d_constraint",
+    "pop_size": 20,
+    "ppdd_attempts": 8,
+    "save_generation_best_routes": false,
+    "surrogate_activation_diversity_threshold": 0.55,
+    "surrogate_activation_feasible_threshold": 0.7,
+    "surrogate_activation_improvement_tolerance": 0.001,
+    "surrogate_activation_mode": "always",
+    "surrogate_activation_patience": 4,
+    "surrogate_activation_warmup_ratio": 0.35,
+    "surrogate_final_max_queries_per_gen": null,
+    "surrogate_high_diversity_filter_multiplier": 0.75,
+    "surrogate_large_filter_multiplier": 0.7,
+    "surrogate_large_instance_requests": 48,
+    "surrogate_low_diversity_filter_multiplier": 1.15,
+    "surrogate_prefilter_distance_margin": 1.04,
+    "surrogate_prefilter_max_skips_per_gen": null,
+    "surrogate_prefilter_min_confidence": 0.45,
+    "surrogate_prefilter_start_ratio": 0.5,
+    "surrogate_prefilter_violation_margin": 1.1,
+    "surrogate_rates": null,
+    "surrogate_refinement_audit": 0.1
+  },
+  "purpose": "Core 900-run NSGA-II ablation protocol (author-confirmed parameters and order, 2026-12-05); generated, not launched; local hashes, not independent preregistration",
+  "schema": 1,
+  "seeds": [
+    30018
+  ]
+}

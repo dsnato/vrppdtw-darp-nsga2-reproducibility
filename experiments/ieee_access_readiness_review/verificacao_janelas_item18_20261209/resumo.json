@@ -1,0 +1,98 @@
+{
+ "a2-16-tw0": {
+  "exact_status": "Optimal",
+  "exact_distance": 332.9775711872022,
+  "exact_valid": true,
+  "exact_gap": 0.0,
+  "decoder_feasible": 803,
+  "decoder_best": 332.9775711872022
+ },
+ "a2-16-tw15": {
+  "exact_status": "Optimal",
+  "exact_distance": 294.24795014249145,
+  "exact_valid": true,
+  "exact_gap": 1.9318203859459765e-16,
+  "decoder_feasible": 903,
+  "decoder_best": 305.17794468342254
+ },
+ "a3-24-tw0": {
+  "exact_status": "Optimal",
+  "exact_distance": 364.345217250871,
+  "exact_valid": true,
+  "exact_gap": 0.0,
+  "decoder_feasible": 976,
+  "decoder_best": 391.2741102304543
+ },
+ "a3-24-tw15": {
+  "exact_status": "Time limit reached",
+  "exact_distance": 351.24471992165815,
+  "exact_valid": true,
+  "exact_gap": 0.04629494348069643,
+  "decoder_feasible": 966,
+  "decoder_best": 395.9630858531489
+ },
+ "a4-32-tw0": {
+  "exact_status": "Time limit reached",
+  "exact_distance": 532.397734826944,
+  "exact_valid": true,
+  "exact_gap": 0.2309647285240794,
+  "decoder_feasible": 614,
+  "decoder_best": 571.8058699949316
+ },
+ "a4-32-tw15": {
+  "exact_status": "Time limit reached",
+  "exact_distance": null,
+  "exact_valid": null,
+  "exact_gap": null,
+  "decoder_feasible": 823,
+  "decoder_best": 556.03247381959
+ },
+ "b2-16-tw0": {
+  "exact_status": "Infeasible",
+  "exact_distance": null,
+  "exact_valid": null,
+  "exact_gap": null,
+  "decoder_feasible": 0,
+  "decoder_best": null
+ },
+ "b2-16-tw15": {
+  "exact_status": "Optimal",
+  "exact_distance": 321.8459088865749,
+  "exact_valid": true,
+  "exact_gap": 0.0,
+  "decoder_feasible": 844,
+  "decoder_best": 322.5927021037685
+ },
+ "b3-24-tw0": {
+  "exact_status": "Infeasible",
+  "exact_distance": null,
+  "exact_valid": null,
+  "exact_gap": null,
+  "decoder_feasible": 0,
+  "decoder_best": null
+ },
+ "b3-24-tw15": {
+  "exact_status": "Optimal",
+  "exact_distance": 395.0834406914501,
+  "exact_valid": true,
+  "exact_gap": 0.0,
+  "decoder_feasible": 632,
+  "decoder_best": 412.8215653488826
+ },
+ "b4-32-tw0": {
+  "exact_status": "Optimal",
+  "exact_distance": 524.7790151666107,
+  "exact_valid": true,
+  "exact_gap": 0.0,
+  "decoder_feasible": 863,
+  "decoder_best": 600.030894166782
+ },
+ "b4-32-tw15": {
+  "exact_status": "Time limit reached",
+  "exact_distance": 509.99746657904177,
+  "exact_valid": true,
+  "exact_gap": 0.11923138894284864,
+  "decoder_feasible": 958,
+  "decoder_best": 593.7353092019348
+ }
+}

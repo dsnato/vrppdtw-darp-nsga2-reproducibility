@@ -1,0 +1,96 @@
+{
+ "utc": "2026-12-07T14:21:54.813748+00:00",
+ "status": "frozen_before_data_local_hashes_not_independent_preregistration",
+ "item": "Péricles item 9: budget curves (factorial_2d_constraint vs heuristic_sampling)",
+ "decisions": "Recommendations of PROTOCOLO_PROPOSTO_ITEM9_20261207.md accepted by the author on 7/12 (\"Sim, prossiga\"); not an approval by Péricles",
+ "grid": {
+  "methods": [
+   "factorial_2d_constraint",
+   "heuristic_sampling"
+  ],
+  "instances": [
+   "a2-16",
+   "a3-24",
+   "a4-32",
+   "b2-16",
+   "b3-24",
+   "b4-32"
+  ],
+  "seeds": [
+   40001,
+   40002,
+   40003,
+   40004,
+   40005,
+   40006,
+   40007,
+   40008,
+   40009,
+   40010,
+   40011,
+   40012,
+   40013,
+   40014,
+   40015,
+   40016,
+   40017,
+   40018,
+   40019,
+   40020,
+   40021,
+   40022,
+   40023,
+   40024,
+   40025,
+   40026,
+   40027,
+   40028,
+   40029,
+   40030
+  ],
+  "instance_dir": "benchmarks/cordeau_darp/official",
+  "max_evaluations": 10000,
+  "checkpoints": [
+   1000,
+   2000,
+   5000,
+   10000
+  ],
+  "runs": 360,
+  "parallel": 14
+ },
+ "analysis": {
+  "family": "6 exact paired two-sided Wilcoxon tests, one per instance, factorial_2d_constraint vs heuristic_sampling, primary HV (50%) at B=10000, Holm m=6 alpha 0.05; non-evaluable instance p=1",
+  "hv_rule": "points outside the fixed reference box excluded and counted (zero contribution)",
+  "descriptive": "bootstrap 10000 seed 41999; per checkpoint and arm: medians/quartiles, median paired difference, outside counts; no tests at other checkpoints",
+  "not": [
+   "no TOST; non-significance is not equivalence",
+   "no test at checkpoints < 10000"
+  ],
+  "script": "experiments/ieee_access_readiness_review/analisar_item9_20261207.py",
+  "run_once": true
+ },
+ "pilot": "piloto_item9_20261207 (seed 49001, verification seeds 30001) is exploratory and not part of the analysis",
+ "artifacts_sha256": {
+  "experiments/ieee_access_readiness_review/curvas_orcamento_item9_20261207.py": "1eb0d3cb67f88b73fdf1139c221cad888854cf6e57491f3d73743cacfc17ffe0",
+  "experiments/ieee_access_readiness_review/analisar_item9_20261207.py": "06f2d5114692e98f09ad050647982cbdcae286b833ce8e5edb5b668650daefa5",
+  "experiments/ieee_access_readiness_review/lancar_item9_20261207.py": "7ce24bc0f9a3134698436d6ba7263dedd70de75b0e8b140464cb154b32e6d0a1",
+  "experiments/ieee_access_readiness_review/amostragem_heuristica_item10_20261207.py": "7782138577809bf4765c909c3cc624bc7688439056179b1e98e50f2a58a5297b",
+  "experiments/ieee_access_readiness_review/referencias_propostas_2x2_20261202.json": "1c30e82fe773a001e210eb34dcf7953507a89bdc084bbfb04811366d8a5c2398",
+  "experiments/ieee_access_readiness_review/neutral_hypervolume.py": "a6fbe0ff420350c2b500a991116a76fc1e980ca301f775adad5e8765c42ddfc3",
+  "experiments/ieee_access_readiness_review/paired_analysis_guard.py": "0a2a6ebd08dff37d1eed006bb17b4e4665914eab81e58df4da7c9998114d9c63",
+  "experiments/ieee_access_readiness_review/PROTOCOLO_PROPOSTO_ITEM9_20261207.md": "1c6ad54a94207d55b85a4f393c2ea43ae10ff185c37d0e835d6f07d77a0d00ab",
+  "experiments/article_vrppdtw/run_ablation_study.py": "1255c0f3641845ef26fe03e684895c75c56ca7d87804d4efc51155ab0e3e712c",
+  "nsga2_v6_advanced.py": "a5a391a82b6dc858556fb4ea9b2d3f7f3b8cef8957a03e99612ef138e6d8e2e6",
+  "decodificador_v3.py": "b8cf955085dbea4b7fb67c1e88bc036c3f6433a5787cc90a0e381c17080f3a46",
+  "src/route_schedule_optimizer.py": "f24a588a46e16a24f4c48b386881cdbde9c8ff6ef14bd4da494369265519d738",
+  "src/instance_readers/cordeau_reader.py": "0c6fa3b3bbf1bfec0c990450a3485fdf7f5a1dd6d413a978412796aa48c0b2bd",
+  "scripts/analyze_objective_reduction_validation.py": "0db12c29228b1bdfa7c7a5a3f811eca962e466c910ab376db9d63c8fadfac0c6",
+  "benchmarks/cordeau_darp/official/a2-16": "8392678f35b9981149bdc21b98000e7cd2fd7d5fdc1874dc85a6a821b813bbef",
+  "benchmarks/cordeau_darp/official/a3-24": "5fada9d873f10a8d00e29ae41275378f1e333b5c59871c44b2cb6a54ecd674d6",
+  "benchmarks/cordeau_darp/official/a4-32": "e1404356dd5e437f5b6b4964a9a58afe433a49ad592931e82932e3c881413896",
+  "benchmarks/cordeau_darp/official/b2-16": "858a23b19251e539730df18027d644ab873809433b85b765d335bb509b9a045f",
+  "benchmarks/cordeau_darp/official/b3-24": "0140e07214c5ba82306a2318ce71ba5d12919070e19faeb3aa934ca20a9bcbf5",
+  "benchmarks/cordeau_darp/official/b4-32": "b5dd35c25e948f35a81356047c3e1391339a365ed9f01ad0e537c810735eff3f"
+ }
+}

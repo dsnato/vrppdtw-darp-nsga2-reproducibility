@@ -1,0 +1,828 @@
+{
+  "status": "analysed",
+  "utc": "2026-12-06T21:01:03.962372+00:00",
+  "progress": {
+    "cells_recorded": 900,
+    "cells_planned": 900,
+    "first_attempt_outcomes": {
+      "complete": 900
+    },
+    "builder_problems": [],
+    "positions_resolved": 900,
+    "next_start": 901,
+    "unresolved": [],
+    "sessions_possibly_still_running": [],
+    "note": "A position of a session that is still running looks interrupted; read only after the block ends."
+  },
+  "inputs": {
+    "master_sha256": "8a579bd847fea02ea073264238d9db4a5173ec84f5376693bcecdb67192415fb",
+    "reference_binding": {
+      "path": "C:\\Projetos\\pibic-ufrpe\\experiments\\ieee_access_readiness_review\\referencias_propostas_2x2_20261202.json",
+      "sha256": "1c30e82fe773a001e210eb34dcf7953507a89bdc084bbfb04811366d8a5c2398"
+    },
+    "session_ledgers_sha256": {
+      "bloco_001": "9f426135ecb80b47091bc0d0fae70179fb084af075ee7dc6d71b746413141da6",
+      "bloco_002": "0be4696d49f7333e63784bd7da57a8468466dd1f41aafa129f8699395d3b0490",
+      "bloco_003": "c416b0125d718324fe6e9e71c4cfb38637e4b40b51f955e59c8a15a094cd9d3c",
+      "bloco_004": "8512254abe75d4dfd7ab663a893d55bc83efa74a1cc0747755985a5686703071",
+      "bloco_005": "502aff2e7208e921d23b33ccefba196698e23caf65a362d94cf834443fe9e0fb"
+    }
+  },
+  "result": {
+    "primary_status": "technical_analysis_not_confirmatory",
+    "bootstrap": {
+      "seed": 31999,
+      "resamples": 10000,
+      "confidence": 0.95,
+      "kind": "paired percentile, median of paired differences"
+    },
+    "interaction_family": {
+      "size": 6,
+      "alpha": 0.05,
+      "adjustment": "Holm within the 6 only"
+    },
+    "status": "technical_secondary_analysis_not_confirmatory",
+    "effect_intervals": [
+      {
+        "instance": "a2-16",
+        "dimension": "2d",
+        "interval": {
+          "median_difference": 0.0005171360146547094,
+          "lower": -3.843451364160533e-05,
+          "upper": 0.000961481732189802,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "a2-16",
+        "dimension": "5d",
+        "interval": {
+          "median_difference": 0.00046785379245702086,
+          "lower": 0.0001231525760820723,
+          "upper": 0.0008528667600837397,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "a3-24",
+        "dimension": "2d",
+        "interval": {
+          "median_difference": -0.005475194449397695,
+          "lower": -0.025181685975805487,
+          "upper": 0.0048684658032781825,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "a3-24",
+        "dimension": "5d",
+        "interval": {
+          "median_difference": -0.004003894621777637,
+          "lower": -0.02098778344110032,
+          "upper": 0.0009175941921687747,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "a4-32",
+        "dimension": "2d",
+        "interval": {
+          "median_difference": -0.02015539008885253,
+          "lower": -0.028108497297532467,
+          "upper": 0.0004991983013480361,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "a4-32",
+        "dimension": "5d",
+        "interval": {
+          "median_difference": -0.023030819946139244,
+          "lower": -0.05433179480333501,
+          "upper": -0.010149109205233056,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "b2-16",
+        "dimension": "2d",
+        "interval": {
+          "median_difference": 0.003828609423111473,
+          "lower": 0.002026739702487068,
+          "upper": 0.00468077456293238,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "b2-16",
+        "dimension": "5d",
+        "interval": {
+          "median_difference": 0.0010726752671296816,
+          "lower": 0.00042697363822729456,
+          "upper": 0.0022056885693284983,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "b3-24",
+        "dimension": "2d",
+        "interval": {
+          "median_difference": -0.0005280783215644708,
+          "lower": -0.009361881301377613,
+          "upper": 0.0031268561217169116,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "b3-24",
+        "dimension": "5d",
+        "interval": {
+          "median_difference": -0.022828253220433616,
+          "lower": -0.031231229068134296,
+          "upper": -0.006401288955554182,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "b4-32",
+        "dimension": "2d",
+        "interval": {
+          "median_difference": -0.001973874576680426,
+          "lower": -0.004257360252666639,
+          "upper": 0.0025432392516773344,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      },
+      {
+        "instance": "b4-32",
+        "dimension": "5d",
+        "interval": {
+          "median_difference": 0.002043376418344761,
+          "lower": 0.00011974178319579254,
+          "upper": 0.0033138823784994026,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "role": "descriptive effect-size interval; not a decision rule"
+      }
+    ],
+    "interaction": [
+      {
+        "instance": "a2-16",
+        "pairs": 30,
+        "interaction_5d_minus_2d": [
+          0.0007234041852290651,
+          0.002521679279266262,
+          -0.00021748806535595855,
+          -0.0004858094703206889,
+          -0.0014589589829345356,
+          0.0012152285955830816,
+          0.0008487836965225676,
+          -0.00042948136261722336,
+          0.0016964033970073567,
+          -0.00010099068499748454,
+          -0.001281949946444913,
+          0.0007786988017315782,
+          -0.0009294826289028141,
+          -0.002624364116594738,
+          -1.3509373049849782e-05,
+          -0.000193029575772094,
+          0.0004586101750982813,
+          -0.0005319929458005856,
+          0.0012952821545706428,
+          0.002678670819576595,
+          -9.095282407102501e-05,
+          -0.0004894494190353094,
+          -0.0012439720996934855,
+          -0.00033918218367252895,
+          -0.0020581677815082605,
+          0.0028563843266289912,
+          -0.0021064971668967036,
+          -0.000824391055831028,
+          8.822693855140007e-05,
+          0.0005776055808368596
+        ],
+        "test": {
+          "n": 30,
+          "w_plus": 221.0,
+          "w_minus": 244.0,
+          "p_value": 0.8235769439488649,
+          "rank_biserial": -0.04946236559139785
+        },
+        "evaluable": true,
+        "interval": {
+          "median_difference": -0.00014701013038478927,
+          "lower": -0.0004876294446779991,
+          "upper": 0.0005181078779675705,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "p_holm_secondary_m6": 1.0,
+        "reject_at_alpha_holm_secondary": false
+      },
+      {
+        "instance": "a3-24",
+        "pairs": 30,
+        "interaction_5d_minus_2d": [
+          -0.06758836588769725,
+          0.01371052908834669,
+          -0.06756926063412919,
+          0.05912044940065436,
+          -0.1102781987314152,
+          -0.1045896876113658,
+          -0.012003358510332934,
+          0.050555801500823144,
+          -0.038269920550928246,
+          -0.03806279307714178,
+          -0.051456390172978705,
+          -0.03231904972423358,
+          0.13046883356445632,
+          0.09852354414045256,
+          0.0008909101339810155,
+          0.10504282468099416,
+          0.018056854156678764,
+          -0.024721727615799494,
+          0.02734531399703366,
+          -0.03970628931819942,
+          0.04605263317686094,
+          0.024175770882272435,
+          -0.034088229666150466,
+          -0.006122235821577976,
+          0.0924247563468019,
+          -0.02926545827371463,
+          0.032462167053976865,
+          0.05198125003022641,
+          -0.019606784536828806,
+          -0.04823754660114808
+        ],
+        "test": {
+          "n": 30,
+          "w_plus": 226.0,
+          "w_minus": 239.0,
+          "p_value": 0.9032264724373817,
+          "rank_biserial": -0.02795698924731183
+        },
+        "evaluable": true,
+        "interval": {
+          "median_difference": -0.009062797165955455,
+          "lower": -0.03320363969519202,
+          "upper": 0.025760542439653047,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "p_holm_secondary_m6": 1.0,
+        "reject_at_alpha_holm_secondary": false
+      },
+      {
+        "instance": "a4-32",
+        "pairs": 30,
+        "interaction_5d_minus_2d": [
+          0.0014630666948147186,
+          -0.04858842744481218,
+          0.07784255578396723,
+          0.00522386764402194,
+          -0.04013268380815321,
+          0.017828470916715133,
+          -0.0008209803489234446,
+          -0.03279802599522924,
+          -0.027630224429614714,
+          -0.06523399051666351,
+          -0.08543729584796042,
+          -0.06414150398543814,
+          0.0134290833685832,
+          -0.03601700953610362,
+          -0.022392460695903588,
+          -0.046283926954652,
+          -0.04616999109804709,
+          -0.018132321251423444,
+          0.037120733461968064,
+          -0.01868692163913349,
+          -0.023112713226816184,
+          0.01865184139509868,
+          0.017192444225982734,
+          -0.031580588205402826,
+          -0.049985692371652735,
+          0.0005473487570135105,
+          0.010085418114803013,
+          0.041765064208606456,
+          -0.017056580640251062,
+          -0.04661842849259068
+        ],
+        "test": {
+          "n": 30,
+          "w_plus": 116.0,
+          "w_minus": 349.0,
+          "p_value": 0.015460003167390823,
+          "rank_biserial": -0.5010752688172043
+        },
+        "evaluable": true,
+        "interval": {
+          "median_difference": -0.02053969116751854,
+          "lower": -0.03440751776566643,
+          "upper": 0.0010052077259141146,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "p_holm_secondary_m6": 0.06184001266956329,
+        "reject_at_alpha_holm_secondary": false
+      },
+      {
+        "instance": "b2-16",
+        "pairs": 30,
+        "interaction_5d_minus_2d": [
+          -0.005334896163508698,
+          -0.0017627625705833594,
+          -0.006065312757212324,
+          -0.0073632136618412836,
+          -0.004463170167361072,
+          -0.004320872957576216,
+          0.005040811518802285,
+          0.0006339229778132283,
+          0.0008501564864500932,
+          -0.007963083577222474,
+          -0.006271955052241152,
+          0.00019650209630572846,
+          0.0019529533632200169,
+          -0.0038350155772016586,
+          -0.00268071062698505,
+          -0.004637341354872468,
+          0.004543007952607495,
+          0.006811522412646376,
+          0.0006687559139955945,
+          0.00020161856984757254,
+          0.003071696779205768,
+          -0.005873223195235547,
+          -0.007400838237639429,
+          0.0034454050540955183,
+          -0.00580760815846032,
+          -0.0032246033963075627,
+          -0.003084280250531965,
+          -0.00610073935341765,
+          -0.008126716799727166,
+          0.006791461109149563
+        ],
+        "test": {
+          "n": 30,
+          "w_plus": 128.0,
+          "w_minus": 337.0,
+          "p_value": 0.03098480962216854,
+          "rank_biserial": -0.44946236559139785
+        },
+        "evaluable": true,
+        "interval": {
+          "median_difference": -0.003154441823419764,
+          "lower": -0.004986118759190583,
+          "upper": 0.0004177707738304004,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "p_holm_secondary_m6": 0.09295442886650562,
+        "reject_at_alpha_holm_secondary": false
+      },
+      {
+        "instance": "b3-24",
+        "pairs": 30,
+        "interaction_5d_minus_2d": [
+          0.016550879595526424,
+          -0.055177627864658366,
+          -0.028968306629622256,
+          -0.01671696131299348,
+          -0.028478663748654418,
+          -0.05034441606071574,
+          -0.0035787004919309168,
+          0.02617794477846494,
+          -0.04002150590714312,
+          -0.03493840308515503,
+          0.028619379088436286,
+          -0.014892613408412692,
+          -0.05108561295897618,
+          -0.008543924358526495,
+          0.0013789948843969668,
+          -0.015207632448835925,
+          0.005256836824965444,
+          -0.00742149207759453,
+          -0.0068965264118736325,
+          -0.007922357919398909,
+          -0.044253028444650094,
+          0.01989601981881793,
+          -0.026815683010261354,
+          -0.03626349491726638,
+          -0.019689143208568086,
+          -0.007014717169807977,
+          -0.024597581147682596,
+          0.009606449353449134,
+          0.007051044348542201,
+          -0.021814468340465312
+        ],
+        "test": {
+          "n": 30,
+          "w_plus": 90.0,
+          "w_minus": 375.0,
+          "p_value": 0.002560090273618698,
+          "rank_biserial": -0.6129032258064516
+        },
+        "evaluable": true,
+        "interval": {
+          "median_difference": -0.015050122928624309,
+          "lower": -0.025706632078971975,
+          "upper": -0.006955621790840805,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "p_holm_secondary_m6": 0.015360541641712189,
+        "reject_at_alpha_holm_secondary": true
+      },
+      {
+        "instance": "b4-32",
+        "pairs": 30,
+        "interaction_5d_minus_2d": [
+          0.0018423088341270877,
+          0.006624672334374193,
+          0.006669570431528382,
+          0.004297039778647788,
+          -0.0010597015027594692,
+          -0.0039473594221065,
+          0.01066296574689024,
+          0.014517343526053716,
+          0.005059458086161206,
+          -0.009783697527795426,
+          0.0015478875362804623,
+          0.011626495474149623,
+          0.0003393704157494959,
+          -0.0034729672012992763,
+          0.004027048679383499,
+          0.001429362701734549,
+          0.007357087225997483,
+          -0.006487250297444902,
+          0.00563205733240385,
+          0.0015607295211269023,
+          0.007419834782915025,
+          0.02665250649273518,
+          -0.0012333689015316673,
+          -0.010146170593874404,
+          0.004781975479948464,
+          -0.005182417887126062,
+          0.006910407132789398,
+          0.0054487419371316015,
+          0.0034927093964438327,
+          0.00911011304106571
+        ],
+        "test": {
+          "n": 30,
+          "w_plus": 358.0,
+          "w_minus": 107.0,
+          "p_value": 0.008705463260412216,
+          "rank_biserial": 0.5397849462365591
+        },
+        "evaluable": true,
+        "interval": {
+          "median_difference": 0.004162044229015643,
+          "lower": 0.0014886251190075056,
+          "upper": 0.006128364833389022,
+          "confidence": 0.95,
+          "resamples": 10000,
+          "bootstrap_seed": 31999,
+          "quantile": "linear interpolation, (n-1)q",
+          "paired_blocks": 30
+        },
+        "p_holm_secondary_m6": 0.04352731630206108,
+        "reject_at_alpha_holm_secondary": true
+      }
+    ],
+    "random_descriptive": {
+      "a2-16": {
+        "factorial_2d_pareto": {
+          "n": 30,
+          "median": 0.07490902262286044,
+          "q1": 0.0743970288667331,
+          "q3": 0.07518481349984701,
+          "min": 0.07340552977087707,
+          "max": 0.07633323839736929
+        },
+        "factorial_2d_constraint": {
+          "n": 30,
+          "median": 0.07513625340129279,
+          "q1": 0.07454272657783781,
+          "q3": 0.07561821579085573,
+          "min": 0.07284938274482428,
+          "max": 0.07638416955351726
+        },
+        "factorial_5d_pareto": {
+          "n": 30,
+          "median": 0.07539903683342158,
+          "q1": 0.07515235356244851,
+          "q3": 0.07589740331927493,
+          "min": 0.07430646146318484,
+          "max": 0.07716554038847934
+        },
+        "factorial_5d_constraint": {
+          "n": 30,
+          "median": 0.07599440343595638,
+          "q1": 0.07552813156523912,
+          "q3": 0.07641870542994135,
+          "min": 0.07407442803506156,
+          "max": 0.07692023319837447
+        },
+        "random": {
+          "n": 30,
+          "median": 0.0760948730523904,
+          "q1": 0.07563413353461552,
+          "q3": 0.07642000137649488,
+          "min": 0.07535246477648203,
+          "max": 0.07688084349140835
+        }
+      },
+      "a3-24": {
+        "factorial_2d_pareto": {
+          "n": 30,
+          "median": 0.1366604118511637,
+          "q1": 0.1157769474824654,
+          "q3": 0.15820574785861624,
+          "min": 0.10139331374145868,
+          "max": 0.1991418277299577
+        },
+        "factorial_2d_constraint": {
+          "n": 30,
+          "median": 0.12383099499225014,
+          "q1": 0.11298147848809258,
+          "q3": 0.1457992781476054,
+          "min": 0.10524858215034716,
+          "max": 0.18821291225399056
+        },
+        "factorial_5d_pareto": {
+          "n": 30,
+          "median": 0.18497929515119513,
+          "q1": 0.12876279579577773,
+          "q3": 0.19322713363105068,
+          "min": 0.10510329401169166,
+          "max": 0.20157356498763984
+        },
+        "factorial_5d_constraint": {
+          "n": 30,
+          "median": 0.16593204641496828,
+          "q1": 0.14364033400056742,
+          "q3": 0.1846751881966844,
+          "min": 0.10630748749472149,
+          "max": 0.1982331771839
+        },
+        "random": {
+          "n": 30,
+          "median": 0.17248861341249427,
+          "q1": 0.1379289589169877,
+          "q3": 0.1844654056204158,
+          "min": 0.10044658212471612,
+          "max": 0.19440653798285978
+        }
+      },
+      "a4-32": {
+        "factorial_2d_pareto": {
+          "n": 30,
+          "median": 0.1835188212488922,
+          "q1": 0.16765157190356272,
+          "q3": 0.2043621362906566,
+          "min": 0.13810064522187657,
+          "max": 0.22608657397124768
+        },
+        "factorial_2d_constraint": {
+          "n": 30,
+          "median": 0.16329150511684115,
+          "q1": 0.15373879047291722,
+          "q3": 0.1821210700404174,
+          "min": 0.14157221393916541,
+          "max": 0.21871488490398716
+        },
+        "factorial_5d_pareto": {
+          "n": 30,
+          "median": 0.21533197441558244,
+          "q1": 0.20491280584572932,
+          "q3": 0.22073534219867647,
+          "min": 0.19220442044529126,
+          "max": 0.2390723012490686
+        },
+        "factorial_5d_constraint": {
+          "n": 30,
+          "median": 0.18275331182995966,
+          "q1": 0.1538147273387172,
+          "q3": 0.2137848199210027,
+          "min": 0.13824684595486586,
+          "max": 0.22777030385107008
+        },
+        "random": {
+          "n": 30,
+          "median": 0.13955652886603842,
+          "q1": 0.13658994395093504,
+          "q3": 0.14538832400119472,
+          "min": 0.12657283566432248,
+          "max": 0.15683056176017257
+        }
+      },
+      "b2-16": {
+        "factorial_2d_pareto": {
+          "n": 30,
+          "median": 0.11995484584423588,
+          "q1": 0.11904943931900955,
+          "q3": 0.12209093998317973,
+          "min": 0.1154925631989982,
+          "max": 0.12322418284337879
+        },
+        "factorial_2d_constraint": {
+          "n": 30,
+          "median": 0.12355569095681544,
+          "q1": 0.12256394204029532,
+          "q3": 0.1253845651020323,
+          "min": 0.11736210713074097,
+          "max": 0.12775563956603758
+        },
+        "factorial_5d_pareto": {
+          "n": 30,
+          "median": 0.12474323740827037,
+          "q1": 0.12297668637909022,
+          "q3": 0.12498995526783303,
+          "min": 0.11718668444778502,
+          "max": 0.12641361506984983
+        },
+        "factorial_5d_constraint": {
+          "n": 30,
+          "median": 0.12545047678434607,
+          "q1": 0.12464435261379614,
+          "q3": 0.1260633513242639,
+          "min": 0.12115480912397006,
+          "max": 0.1282943510607484
+        },
+        "random": {
+          "n": 30,
+          "median": 0.1251037779820397,
+          "q1": 0.12366516364503358,
+          "q3": 0.1257731426661992,
+          "min": 0.12163746280971734,
+          "max": 0.12805980339131606
+        }
+      },
+      "b3-24": {
+        "factorial_2d_pareto": {
+          "n": 30,
+          "median": 0.1292230786799424,
+          "q1": 0.11954114299877135,
+          "q3": 0.14692755258347107,
+          "min": 0.10834179271899641,
+          "max": 0.15718334692581706
+        },
+        "factorial_2d_constraint": {
+          "n": 30,
+          "median": 0.12814193361141807,
+          "q1": 0.11940872725226775,
+          "q3": 0.13424631796536318,
+          "min": 0.11297952459884487,
+          "max": 0.15400204463055128
+        },
+        "factorial_5d_pareto": {
+          "n": 30,
+          "median": 0.15911058094503427,
+          "q1": 0.15418643191908107,
+          "q3": 0.1627197640190929,
+          "min": 0.1177429505541408,
+          "max": 0.17247448282265906
+        },
+        "factorial_5d_constraint": {
+          "n": 30,
+          "median": 0.13121099570702566,
+          "q1": 0.12130683225736624,
+          "q3": 0.15743629625090863,
+          "min": 0.11078188770171958,
+          "max": 0.16503950723214889
+        },
+        "random": {
+          "n": 30,
+          "median": 0.11929384436271681,
+          "q1": 0.1182107218644274,
+          "q3": 0.12176379131947762,
+          "min": 0.11567963727014763,
+          "max": 0.13516024235444804
+        }
+      },
+      "b4-32": {
+        "factorial_2d_pareto": {
+          "n": 30,
+          "median": 0.1526355617501967,
+          "q1": 0.1510109059827531,
+          "q3": 0.154284881265577,
+          "min": 0.14520662382581712,
+          "max": 0.1624469342224955
+        },
+        "factorial_2d_constraint": {
+          "n": 30,
+          "median": 0.15168318845117373,
+          "q1": 0.14865497500123917,
+          "q3": 0.15559302345126247,
+          "min": 0.14442238202796875,
+          "max": 0.16100490927093236
+        },
+        "factorial_5d_pareto": {
+          "n": 30,
+          "median": 0.1548300142816797,
+          "q1": 0.15351466860690072,
+          "q3": 0.15650002192676668,
+          "min": 0.14716444694492065,
+          "max": 0.16062768568332708
+        },
+        "factorial_5d_constraint": {
+          "n": 30,
+          "median": 0.15620156973493776,
+          "q1": 0.15464955610713274,
+          "q3": 0.15789804379746322,
+          "min": 0.15162013731450882,
+          "max": 0.18114984915380597
+        },
+        "random": {
+          "n": 30,
+          "median": 0.1511513672620829,
+          "q1": 0.14993585817244126,
+          "q3": 0.15194192298546305,
+          "min": 0.14835018588775056,
+          "max": 0.1558753164129129
+        }
+      }
+    },
+    "limitations": [
+      "Secondary results never change or re-adjust the 12 primary results.",
+      "Bootstrap percentile intervals with 30 paired blocks are approximate and may be degenerate for discrete data; they are descriptive.",
+      "The interaction mixes two primary contrasts per seed; it is evaluable only when both are.",
+      "Random search is descriptive only; no test against factorial methods is planned.",
+      "Synthetic inputs give technical diagnostics, not results."
+    ]
+  },
+  "note": "Pre-declared analysis; one run. Local hashes are not independent preregistration."
+}

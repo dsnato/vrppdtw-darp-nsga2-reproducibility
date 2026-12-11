@@ -1,0 +1,418 @@
+{
+  "instance": "v9_ufrpe",
+  "purpose": "Refined UFRPE validation instance derived from the structural logic of Cordeau a2-16.",
+  "design_rationale": [
+    "Keep Cordeau a2-16 header semantics, number of requests, capacity, service times, horizon, and time-window pattern.",
+    "Replace abstract benchmark coordinates by UFRPE physical centers.",
+    "Use the real UFRPE campus matrix for distance in km and travel time in minutes.",
+    "Keep Cordeau benchmarks separate: Cordeau uses Euclidean benchmark units; UFRPE v9 uses sidecar campus matrices."
+  ],
+  "source_template": {
+    "name": "a2-16",
+    "vehicles": 2,
+    "requests": 16,
+    "planning_horizon": 480,
+    "vehicle_capacity": 3,
+    "max_ride_time": 30
+  },
+  "files": {
+    "instance": "instances/v9_ufrpe.txt",
+    "matrix": "instances/v9_ufrpe_matrix.json",
+    "known_solution": "instances/v9_ufrpe_known_solution.json"
+  },
+  "requests": [
+    {
+      "request": 1,
+      "pickup_node": 1,
+      "delivery_node": 17
+    },
+    {
+      "request": 2,
+      "pickup_node": 2,
+      "delivery_node": 18
+    },
+    {
+      "request": 3,
+      "pickup_node": 3,
+      "delivery_node": 19
+    },
+    {
+      "request": 4,
+      "pickup_node": 4,
+      "delivery_node": 20
+    },
+    {
+      "request": 5,
+      "pickup_node": 5,
+      "delivery_node": 21
+    },
+    {
+      "request": 6,
+      "pickup_node": 6,
+      "delivery_node": 22
+    },
+    {
+      "request": 7,
+      "pickup_node": 7,
+      "delivery_node": 23
+    },
+    {
+      "request": 8,
+      "pickup_node": 8,
+      "delivery_node": 24
+    },
+    {
+      "request": 9,
+      "pickup_node": 9,
+      "delivery_node": 25
+    },
+    {
+      "request": 10,
+      "pickup_node": 10,
+      "delivery_node": 26
+    },
+    {
+      "request": 11,
+      "pickup_node": 11,
+      "delivery_node": 27
+    },
+    {
+      "request": 12,
+      "pickup_node": 12,
+      "delivery_node": 28
+    },
+    {
+      "request": 13,
+      "pickup_node": 13,
+      "delivery_node": 29
+    },
+    {
+      "request": 14,
+      "pickup_node": 14,
+      "delivery_node": 30
+    },
+    {
+      "request": 15,
+      "pickup_node": 15,
+      "delivery_node": 31
+    },
+    {
+      "request": 16,
+      "pickup_node": 16,
+      "delivery_node": 32
+    }
+  ],
+  "node_to_campus_center": {
+    "0": {
+      "id": 0,
+      "code": "C1",
+      "name": "Reitoria",
+      "x": -8.014473,
+      "y": -34.950416,
+      "latitude": -8.014473,
+      "longitude": -34.950416
+    },
+    "1": {
+      "id": 1,
+      "code": "C2",
+      "name": "Biblioteca Central",
+      "x": -8.013984,
+      "y": -34.948581,
+      "latitude": -8.013984,
+      "longitude": -34.948581
+    },
+    "2": {
+      "id": 2,
+      "code": "C3",
+      "name": "Medicina Veterinaria",
+      "x": -8.015066,
+      "y": -34.947368,
+      "latitude": -8.015066,
+      "longitude": -34.947368
+    },
+    "3": {
+      "id": 6,
+      "code": "C7",
+      "name": "Biblioteca Setorial",
+      "x": -8.016108,
+      "y": -34.949247,
+      "latitude": -8.016108,
+      "longitude": -34.949247
+    },
+    "4": {
+      "id": 7,
+      "code": "C8",
+      "name": "Portaria da Reitoria",
+      "x": -8.016332,
+      "y": -34.950959,
+      "latitude": -8.016332,
+      "longitude": -34.950959
+    },
+    "5": {
+      "id": 8,
+      "code": "C9",
+      "name": "Zootecnia",
+      "x": -8.020065,
+      "y": -34.953861,
+      "latitude": -8.020065,
+      "longitude": -34.953861
+    },
+    "6": {
+      "id": 10,
+      "code": "C11",
+      "name": "Portaria LAFEPE",
+      "x": -8.016262,
+      "y": -34.945282,
+      "latitude": -8.016262,
+      "longitude": -34.945282
+    },
+    "7": {
+      "id": 3,
+      "code": "C4",
+      "name": "CEAGRI",
+      "x": -8.0177,
+      "y": -34.944804,
+      "latitude": -8.0177,
+      "longitude": -34.944804
+    },
+    "8": {
+      "id": 4,
+      "code": "C5",
+      "name": "Pesca",
+      "x": -8.019686,
+      "y": -34.944149,
+      "latitude": -8.019686,
+      "longitude": -34.944149
+    },
+    "9": {
+      "id": 1,
+      "code": "C2",
+      "name": "Biblioteca Central",
+      "x": -8.013984,
+      "y": -34.948581,
+      "latitude": -8.013984,
+      "longitude": -34.948581
+    },
+    "10": {
+      "id": 5,
+      "code": "C6",
+      "name": "Administracao",
+      "x": -8.01838,
+      "y": -34.949955,
+      "latitude": -8.01838,
+      "longitude": -34.949955
+    },
+    "11": {
+      "id": 2,
+      "code": "C3",
+      "name": "Medicina Veterinaria",
+      "x": -8.015066,
+      "y": -34.947368,
+      "latitude": -8.015066,
+      "longitude": -34.947368
+    },
+    "12": {
+      "id": 10,
+      "code": "C11",
+      "name": "Portaria LAFEPE",
+      "x": -8.016262,
+      "y": -34.945282,
+      "latitude": -8.016262,
+      "longitude": -34.945282
+    },
+    "13": {
+      "id": 9,
+      "code": "C10",
+      "name": "CEGOE",
+      "x": -8.017387,
+      "y": -34.950117,
+      "latitude": -8.017387,
+      "longitude": -34.950117
+    },
+    "14": {
+      "id": 3,
+      "code": "C4",
+      "name": "CEAGRI",
+      "x": -8.0177,
+      "y": -34.944804,
+      "latitude": -8.0177,
+      "longitude": -34.944804
+    },
+    "15": {
+      "id": 4,
+      "code": "C5",
+      "name": "Pesca",
+      "x": -8.019686,
+      "y": -34.944149,
+      "latitude": -8.019686,
+      "longitude": -34.944149
+    },
+    "16": {
+      "id": 8,
+      "code": "C9",
+      "name": "Zootecnia",
+      "x": -8.020065,
+      "y": -34.953861,
+      "latitude": -8.020065,
+      "longitude": -34.953861
+    },
+    "17": {
+      "id": 2,
+      "code": "C3",
+      "name": "Medicina Veterinaria",
+      "x": -8.015066,
+      "y": -34.947368,
+      "latitude": -8.015066,
+      "longitude": -34.947368
+    },
+    "18": {
+      "id": 6,
+      "code": "C7",
+      "name": "Biblioteca Setorial",
+      "x": -8.016108,
+      "y": -34.949247,
+      "latitude": -8.016108,
+      "longitude": -34.949247
+    },
+    "19": {
+      "id": 8,
+      "code": "C9",
+      "name": "Zootecnia",
+      "x": -8.020065,
+      "y": -34.953861,
+      "latitude": -8.020065,
+      "longitude": -34.953861
+    },
+    "20": {
+      "id": 10,
+      "code": "C11",
+      "name": "Portaria LAFEPE",
+      "x": -8.016262,
+      "y": -34.945282,
+      "latitude": -8.016262,
+      "longitude": -34.945282
+    },
+    "21": {
+      "id": 7,
+      "code": "C8",
+      "name": "Portaria da Reitoria",
+      "x": -8.016332,
+      "y": -34.950959,
+      "latitude": -8.016332,
+      "longitude": -34.950959
+    },
+    "22": {
+      "id": 9,
+      "code": "C10",
+      "name": "CEGOE",
+      "x": -8.017387,
+      "y": -34.950117,
+      "latitude": -8.017387,
+      "longitude": -34.950117
+    },
+    "23": {
+      "id": 5,
+      "code": "C6",
+      "name": "Administracao",
+      "x": -8.01838,
+      "y": -34.949955,
+      "latitude": -8.01838,
+      "longitude": -34.949955
+    },
+    "24": {
+      "id": 3,
+      "code": "C4",
+      "name": "CEAGRI",
+      "x": -8.0177,
+      "y": -34.944804,
+      "latitude": -8.0177,
+      "longitude": -34.944804
+    },
+    "25": {
+      "id": 10,
+      "code": "C11",
+      "name": "Portaria LAFEPE",
+      "x": -8.016262,
+      "y": -34.945282,
+      "latitude": -8.016262,
+      "longitude": -34.945282
+    },
+    "26": {
+      "id": 7,
+      "code": "C8",
+      "name": "Portaria da Reitoria",
+      "x": -8.016332,
+      "y": -34.950959,
+      "latitude": -8.016332,
+      "longitude": -34.950959
+    },
+    "27": {
+      "id": 1,
+      "code": "C2",
+      "name": "Biblioteca Central",
+      "x": -8.013984,
+      "y": -34.948581,
+      "latitude": -8.013984,
+      "longitude": -34.948581
+    },
+    "28": {
+      "id": 6,
+      "code": "C7",
+      "name": "Biblioteca Setorial",
+      "x": -8.016108,
+      "y": -34.949247,
+      "latitude": -8.016108,
+      "longitude": -34.949247
+    },
+    "29": {
+      "id": 2,
+      "code": "C3",
+      "name": "Medicina Veterinaria",
+      "x": -8.015066,
+      "y": -34.947368,
+      "latitude": -8.015066,
+      "longitude": -34.947368
+    },
+    "30": {
+      "id": 3,
+      "code": "C4",
+      "name": "CEAGRI",
+      "x": -8.0177,
+      "y": -34.944804,
+      "latitude": -8.0177,
+      "longitude": -34.944804
+    },
+    "31": {
+      "id": 9,
+      "code": "C10",
+      "name": "CEGOE",
+      "x": -8.017387,
+      "y": -34.950117,
+      "latitude": -8.017387,
+      "longitude": -34.950117
+    },
+    "32": {
+      "id": 5,
+      "code": "C6",
+      "name": "Administracao",
+      "x": -8.01838,
+      "y": -34.949955,
+      "latitude": -8.01838,
+      "longitude": -34.949955
+    },
+    "33": {
+      "id": 0,
+      "code": "C1",
+      "name": "Reitoria",
+      "x": -8.014473,
+      "y": -34.950416,
+      "latitude": -8.014473,
+      "longitude": -34.950416
+    }
+  },
+  "fallback_policy": {
+    "preferred": "v9_ufrpe_matrix.json",
+    "fallback": "Haversine only if the matrix file is absent or invalid in a future loader path.",
+    "audit_rule": "If fallback_used=true, the matrix must be reviewed before using the result as final article evidence."
+  }
+}

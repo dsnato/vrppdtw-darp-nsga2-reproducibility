@@ -1,0 +1,48 @@
+{
+  "status": "validated",
+  "mode": "v9_exploratory",
+  "owner": {
+    "pid": 10304,
+    "creation_filetime": "134401897132443647"
+  },
+  "time_limit_seconds": 60,
+  "threads": 1,
+  "solver_version": "1.16.0",
+  "note": "Snapshot records data passed to this model. Hashes cover named files, not all dependencies. No global v9 optimality claim.",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "arc_pruning": {
+    "enabled": false,
+    "arcs_before_per_vehicle": 1056,
+    "arcs_after_per_vehicle": 1056,
+    "temporal_slack": null
+  },
+  "vehicle_symmetry_breaking": true,
+  "ride_time_lower_bound": true,
+  "hashes": {
+    "model_sha256": "c200d741734002680b673d8daecd8daae814cba5ccaed511f1f317acfaf4a99c",
+    "prototype_sha256": "700db1138cef3a7945d883bd7e5adfa26acd75c52f90525c00d02f9703d53ecb",
+    "instance_snapshot_sha256": "02ec162d7a3b50dec9ddcf2a45ba7c2f840a221ac5a79d8b685519723ed2d5cd",
+    "validator_sha256": "08925bc730875cafb0d9cb4abcaa380a70c497c1fafb23e6bf0c44dc392eb349",
+    "reader_sha256": "0c6fa3b3bbf1bfec0c990450a3485fdf7f5a1dd6d413a978412796aa48c0b2bd",
+    "instance_class_sha256": "b0b02dda6337628c3a58121b99a94fbc5a45df1e9c2fac7725be4205757c0a96",
+    "highspy_binary_sha256": "83689bfb31f9727f0303b42b472b7dd6e10bdc82b9929f344fecda1c464ca5d8",
+    "instance_sha256": "6f52c60b70541bd6b94c397d81db18a5ecadd69a7fd56e83af8a721eb05adf25",
+    "matrix_file_sha256": "aa3553691f48bfb307b02b7ddc345730d73070fa3b7df49333e74327c5d56549",
+    "warm_start_sha256": "f22d92bd408c569db61205fcd13aaeb940717c1821f4651b487bdbc00d1c3b69"
+  },
+  "model_export_status": "HighsStatus.kWarning",
+  "solver_options": {
+    "time_limit": 60.0,
+    "threads": 1,
+    "random_seed": 0,
+    "mip_rel_gap": 0.0001,
+    "mip_abs_gap": 1e-06,
+    "mip_feasibility_tolerance": 1e-06,
+    "primal_feasibility_tolerance": 1e-07
+  },
+  "solver_status": "Optimal",
+  "objective": 13.859999999999998,
+  "mip_node_count": 665,
+  "scope": "v9_exploratory_only"
+}

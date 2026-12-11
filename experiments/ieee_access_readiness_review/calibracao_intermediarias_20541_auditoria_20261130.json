@@ -1,0 +1,188 @@
+{
+  "status": "exploratory_not_confirmatory",
+  "protocol": "PROTOCOLO_CALIBRACAO_INTERMEDIARIAS_20541_20261130.md",
+  "input_sha256": {
+    "benchmarks/cordeau_darp/official/a3-24": "5fada9d873f10a8d00e29ae41275378f1e333b5c59871c44b2cb6a54ecd674d6",
+    "benchmarks/cordeau_darp/official/b3-24": "0140e07214c5ba82306a2318ce71ba5d12919070e19faeb3aa934ca20a9bcbf5",
+    "decodificador_v3.py": "b8cf955085dbea4b7fb67c1e88bc036c3f6433a5787cc90a0e381c17080f3a46",
+    "src/independent_route_validator.py": "46a1114d507de716dcd33e5f87e6cba0cc1b0b0bb65cc6b658bdfa5cba2403a0"
+  },
+  "cases": [
+    {
+      "instance": "a3-24",
+      "seed": 20541,
+      "records": [
+        {
+          "method": "factorial_2d_pareto",
+          "evaluations": 100,
+          "feasible_candidates": 86,
+          "representatives_validated": 74,
+          "runtime_seconds": 11.1423,
+          "cpu_seconds": 11.0156,
+          "fingerprint": "30e789a16896adbb453ed0d8d149d7ac6976e0524d66236873c2955a2e2ebd51",
+          "result_sha256": "3dd0ddb32df9a7471444c3f731ba7354f1a41454068afbd3c84dca31066b3cec",
+          "sidecar_sha256": "ea022e47421945101907c19d986a9996c952fa6e3f3f8c155e682873eabd48f4"
+        },
+        {
+          "method": "factorial_2d_constraint",
+          "evaluations": 100,
+          "feasible_candidates": 95,
+          "representatives_validated": 78,
+          "runtime_seconds": 15.9196,
+          "cpu_seconds": 15.2188,
+          "fingerprint": "14b2753e9542aecfb539e288fef3300bcca7eeb48bb3e7ebc3bede95d92e9014",
+          "result_sha256": "44f85ecae5f6563b32909d5870597f6d1e5ea8f3f005b999bfd596eb25fb1457",
+          "sidecar_sha256": "05318744633b1bb1fe87a2231f4587f6e01e5baa043c862a888b5a079b73388d"
+        },
+        {
+          "method": "factorial_5d_pareto",
+          "evaluations": 100,
+          "feasible_candidates": 81,
+          "representatives_validated": 75,
+          "runtime_seconds": 15.1616,
+          "cpu_seconds": 14.7656,
+          "fingerprint": "ee5f8e9e1a2006b4a9f89295b9c71374c42ee1a2b3f7fa52ae03ee56d337b91c",
+          "result_sha256": "2a84714aaf31e72225e22694913aac68acee786bd0e0569752b3e3dca8f3bc16",
+          "sidecar_sha256": "216135ef006438b18f2599c3d41c118d5b86db4108f25d4d7fcf0c93297b18fa"
+        },
+        {
+          "method": "factorial_5d_constraint",
+          "evaluations": 100,
+          "feasible_candidates": 95,
+          "representatives_validated": 84,
+          "runtime_seconds": 15.6448,
+          "cpu_seconds": 14.7344,
+          "fingerprint": "7924f7e3630e2753a7ae00d3b27ff85a923462f92c00fc99ee4048a5bcbc6eaf",
+          "result_sha256": "2e9871e1f4e0a3a9a7f345d8fe7b3edff9db4f4bc17f6a8351b8074308f853b3",
+          "sidecar_sha256": "62698bbe942979dd7b7e27a0bf1daa7cbbaafa190321c2be2f6e613c945de64d"
+        }
+      ],
+      "representatives_validated": 311,
+      "calibration_maxima": [
+        494.08240863825927,
+        1246.7786837515466,
+        652.8606368443892
+      ],
+      "provisional_references": [
+        {
+          "margin": 0.2,
+          "lower": [
+            0,
+            0,
+            0
+          ],
+          "reference": [
+            592.8988903659111,
+            1496.1344205018559,
+            783.432764213267
+          ]
+        },
+        {
+          "margin": 0.5,
+          "lower": [
+            0,
+            0,
+            0
+          ],
+          "reference": [
+            741.1236129573889,
+            1870.1680256273198,
+            979.2909552665838
+          ]
+        }
+      ],
+      "status": "exploratory_not_frozen"
+    },
+    {
+      "instance": "b3-24",
+      "seed": 20541,
+      "records": [
+        {
+          "method": "factorial_2d_pareto",
+          "evaluations": 100,
+          "feasible_candidates": 16,
+          "representatives_validated": 16,
+          "runtime_seconds": 10.6111,
+          "cpu_seconds": 10.5781,
+          "fingerprint": "3b379ec3735799152f3b0e9cea1a417ae55da7ba6c0af792a38019f0e32a1052",
+          "result_sha256": "dac900fc643953ccbe9bcb6eb262321ccdf4d597ed181c0a866df13181b41d36",
+          "sidecar_sha256": "83fba91e8a0c613d96a39f76bd86e47a0e371fca06aa151a233b4f198017eecf"
+        },
+        {
+          "method": "factorial_2d_constraint",
+          "evaluations": 100,
+          "feasible_candidates": 53,
+          "representatives_validated": 34,
+          "runtime_seconds": 6.7209,
+          "cpu_seconds": 6.5469,
+          "fingerprint": "fb3b6703d80b11529f1419c0ea1ddb036fbb2ced6439342ef1bf93658b400361",
+          "result_sha256": "852a2915117c60beb016f3d35c4b1e8a9fa91191ab5b0ff4b5e358ddffb40428",
+          "sidecar_sha256": "814c61c9db5b7bd3e73f591c2d52b5240060c2045d760e80d8e2ae8e25237e3e"
+        },
+        {
+          "method": "factorial_5d_pareto",
+          "evaluations": 100,
+          "feasible_candidates": 16,
+          "representatives_validated": 16,
+          "runtime_seconds": 6.5919,
+          "cpu_seconds": 6.5312,
+          "fingerprint": "7c44edcd361ae01dd2beb04a8b048802340d03cf580a6698c73752d87e327837",
+          "result_sha256": "7c0d72f3043ca2b9701a8ff06c065bd085fdab28dda74204004cc12b6753219e",
+          "sidecar_sha256": "26bce6920d2f6453c6033781195a054e91ee226f97c030985900e3b4f17ace32"
+        },
+        {
+          "method": "factorial_5d_constraint",
+          "evaluations": 100,
+          "feasible_candidates": 42,
+          "representatives_validated": 28,
+          "runtime_seconds": 7.3347,
+          "cpu_seconds": 7.2656,
+          "fingerprint": "fcb6619aacaddcbcc8dd52db8d29a72c6c43cf6fa1a4a16eacfc363759816b63",
+          "result_sha256": "7ebbded5b88b7c87cef2c971342665863a0660170083e125a7b67e84eb48cd85",
+          "sidecar_sha256": "b101a0607aa2f791dfb22370dee7f2bd050bb8d5abbe7252b9f517bd879f2ec8"
+        }
+      ],
+      "representatives_validated": 94,
+      "calibration_maxima": [
+        511.31829130873757,
+        1228.425118424374,
+        591.460593122807
+      ],
+      "provisional_references": [
+        {
+          "margin": 0.2,
+          "lower": [
+            0,
+            0,
+            0
+          ],
+          "reference": [
+            613.5819495704851,
+            1474.1101421092487,
+            709.7527117473684
+          ]
+        },
+        {
+          "margin": 0.5,
+          "lower": [
+            0,
+            0,
+            0
+          ],
+          "reference": [
+            766.9774369631064,
+            1842.637677636561,
+            887.1908896842106
+          ]
+        }
+      ],
+      "status": "exploratory_not_frozen"
+    }
+  ],
+  "limitations": [
+    "One seed per instance; bounds are illustrative and not independently verified.",
+    "One representative per objective triple validated.",
+    "Same seed does not ensure identical random streams.",
+    "Internal runtimes exclude some startup/orchestration; no HV or statistical inference."
+  ]
+}

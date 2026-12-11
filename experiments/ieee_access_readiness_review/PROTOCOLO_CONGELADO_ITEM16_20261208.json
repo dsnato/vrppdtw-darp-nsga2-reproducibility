@@ -1,0 +1,110 @@
+{
+ "utc": "2026-12-09T00:00:39.813996+00:00",
+ "status": "frozen_before_data_local_hashes_not_independent_preregistration",
+ "item": "Péricles item 16: NSGA-III and 3D formulations",
+ "decisions": "Item chosen by the author on 8/12 (PROPOSTA_ITENS15A18_20261208.md §7); details of PROTOCOLO_PROPOSTO_ITEM16_20261208.md accepted by the author; not an approval by Péricles",
+ "grid": {
+  "methods": [
+   "factorial_2d_constraint",
+   "factorial_3d_constraint",
+   "nsga3_3d_constraint"
+  ],
+  "objectives_3d": [
+   "distancia",
+   "inconveniencia_passageiro",
+   "tempo_espera"
+  ],
+  "reference_divisions": 4,
+  "instances": [
+   "a2-16",
+   "a3-24",
+   "a4-32",
+   "b2-16",
+   "b3-24",
+   "b4-32"
+  ],
+  "seeds": [
+   42001,
+   42002,
+   42003,
+   42004,
+   42005,
+   42006,
+   42007,
+   42008,
+   42009,
+   42010,
+   42011,
+   42012,
+   42013,
+   42014,
+   42015,
+   42016,
+   42017,
+   42018,
+   42019,
+   42020,
+   42021,
+   42022,
+   42023,
+   42024,
+   42025,
+   42026,
+   42027,
+   42028,
+   42029,
+   42030
+  ],
+  "instance_dir": "benchmarks/cordeau_darp/official",
+  "max_evaluations": 1000,
+  "pinned_logical_cpus": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "runs": 540,
+  "machine": "12th Gen Intel Core i7-12700H (6 performance cores with 2 threads each, 8 efficiency cores)"
+ },
+ "analysis": {
+  "family": "12 exact paired two-sided Wilcoxon tests, per instance 3d-2d and nsga3-3d, primary HV (50%) at 1000 evaluations, Holm m=12 alpha 0.05; non-evaluable instance p=1 for its 2 contrasts",
+  "hv_rule": "points outside the fixed reference box excluded and counted (zero contribution)",
+  "caveat": "3D formulations optimize two of the three HV axes; HV favors them by construction",
+  "descriptive": "bootstrap 10000 seed 42998; quartiles per method/arm; best distance; feasible candidates; distinct points; outside counts; wall time; niching calls; nsga3-2d median (no test)",
+  "not": [
+   "no TOST; non-significance is not equivalence",
+   "no test nsga3 vs 2d"
+  ],
+  "script": "experiments/ieee_access_readiness_review/analisar_item16_20261208.py",
+  "run_once": true
+ },
+ "pilot": "piloto_item16_20261208 (seed 49201, unpinned) is exploratory and not part of the analysis",
+ "artifacts_sha256": {
+  "experiments/ieee_access_readiness_review/formulacoes_item16_20261208.py": "3c38fd1920430c5784603ca232cb12e42bb687adb76bed2a97bd8ab858f28b5c",
+  "experiments/ieee_access_readiness_review/nsga3_item16_20261208.py": "2a51fc550a40c6a72f86735b0e20556074f1ff432d1b4d25517407b423682a37",
+  "experiments/ieee_access_readiness_review/analisar_item16_20261208.py": "9b3b43d135be319fd2c84725b3b9e6e2a8f057ff37d65e38dd898e4f17405dca",
+  "experiments/ieee_access_readiness_review/lancar_item16_20261208.py": "349b92fbc3c4ce4fc3ee4144be5cf107ea860916143e6557d2b593e5e79d5623",
+  "experiments/ieee_access_readiness_review/test_nsga3_item16_20261208.py": "0787a9e6a9322f27bd6bae5006b60cd7be60eda63078638dbccfa930b195262e",
+  "experiments/ieee_access_readiness_review/curvas_orcamento_item9_20261207.py": "1eb0d3cb67f88b73fdf1139c221cad888854cf6e57491f3d73743cacfc17ffe0",
+  "experiments/ieee_access_readiness_review/kpd_tempo_item11_20261208.py": "24043480e2729e238b9785addb8388732d2a0a6da188a2691e00b1da5d8ee4d2",
+  "experiments/ieee_access_readiness_review/amostragem_heuristica_item10_20261207.py": "7782138577809bf4765c909c3cc624bc7688439056179b1e98e50f2a58a5297b",
+  "experiments/ieee_access_readiness_review/referencias_propostas_2x2_20261202.json": "1c30e82fe773a001e210eb34dcf7953507a89bdc084bbfb04811366d8a5c2398",
+  "experiments/ieee_access_readiness_review/neutral_hypervolume.py": "a6fbe0ff420350c2b500a991116a76fc1e980ca301f775adad5e8765c42ddfc3",
+  "experiments/ieee_access_readiness_review/paired_analysis_guard.py": "0a2a6ebd08dff37d1eed006bb17b4e4665914eab81e58df4da7c9998114d9c63",
+  "experiments/ieee_access_readiness_review/PROTOCOLO_PROPOSTO_ITEM16_20261208.md": "63d5b08bfc073625e0cafe2c164c31390b9379468206004f22b6f0c1235ea99f",
+  "experiments/article_vrppdtw/run_ablation_study.py": "1255c0f3641845ef26fe03e684895c75c56ca7d87804d4efc51155ab0e3e712c",
+  "nsga2_v6_advanced.py": "a5a391a82b6dc858556fb4ea9b2d3f7f3b8cef8957a03e99612ef138e6d8e2e6",
+  "decodificador_v3.py": "b8cf955085dbea4b7fb67c1e88bc036c3f6433a5787cc90a0e381c17080f3a46",
+  "src/route_schedule_optimizer.py": "f24a588a46e16a24f4c48b386881cdbde9c8ff6ef14bd4da494369265519d738",
+  "src/instance_readers/cordeau_reader.py": "0c6fa3b3bbf1bfec0c990450a3485fdf7f5a1dd6d413a978412796aa48c0b2bd",
+  "scripts/analyze_objective_reduction_validation.py": "0db12c29228b1bdfa7c7a5a3f811eca962e466c910ab376db9d63c8fadfac0c6",
+  "benchmarks/cordeau_darp/official/a2-16": "8392678f35b9981149bdc21b98000e7cd2fd7d5fdc1874dc85a6a821b813bbef",
+  "benchmarks/cordeau_darp/official/a3-24": "5fada9d873f10a8d00e29ae41275378f1e333b5c59871c44b2cb6a54ecd674d6",
+  "benchmarks/cordeau_darp/official/a4-32": "e1404356dd5e437f5b6b4964a9a58afe433a49ad592931e82932e3c881413896",
+  "benchmarks/cordeau_darp/official/b2-16": "858a23b19251e539730df18027d644ab873809433b85b765d335bb509b9a045f",
+  "benchmarks/cordeau_darp/official/b3-24": "0140e07214c5ba82306a2318ce71ba5d12919070e19faeb3aa934ca20a9bcbf5",
+  "benchmarks/cordeau_darp/official/b4-32": "b5dd35c25e948f35a81356047c3e1391339a365ed9f01ad0e537c810735eff3f"
+ }
+}

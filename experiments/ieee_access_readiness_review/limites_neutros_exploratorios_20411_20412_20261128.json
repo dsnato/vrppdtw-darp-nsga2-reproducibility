@@ -1,0 +1,494 @@
+{
+  "status": "exploratory_not_frozen",
+  "instance": "a2-16",
+  "objective_names": [
+    "distancia",
+    "tempo_total",
+    "tempo_espera"
+  ],
+  "definitions": "feasible unique objective triples saved in calibration sidecars; lower bounds zero; reference is max times (1+margin)",
+  "proposals": [
+    {
+      "margin": 0.2,
+      "lower": [
+        0,
+        0,
+        0
+      ],
+      "reference": [
+        477.17718670300917,
+        959.0068123454555,
+        434.63758131435185
+      ],
+      "calibration_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        362.19798442862657
+      ],
+      "points": 426
+    },
+    {
+      "margin": 0.5,
+      "lower": [
+        0,
+        0,
+        0
+      ],
+      "reference": [
+        596.4714833787615,
+        1198.7585154318194,
+        543.2969766429399
+      ],
+      "calibration_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        362.19798442862657
+      ],
+      "points": 426
+    }
+  ],
+  "seed_holdout": [
+    {
+      "margin": 0.2,
+      "train_seed": 20411,
+      "holdout_seed": 20412,
+      "method": "factorial_2d_pareto",
+      "train_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        359.20539113572374
+      ],
+      "reference": [
+        477.17718670300917,
+        959.0068123454555,
+        431.0464693628685
+      ],
+      "holdout_points": 36,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.2,
+      "train_seed": 20411,
+      "holdout_seed": 20412,
+      "method": "factorial_2d_constraint",
+      "train_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        359.20539113572374
+      ],
+      "reference": [
+        477.17718670300917,
+        959.0068123454555,
+        431.0464693628685
+      ],
+      "holdout_points": 52,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.2,
+      "train_seed": 20411,
+      "holdout_seed": 20412,
+      "method": "factorial_5d_pareto",
+      "train_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        359.20539113572374
+      ],
+      "reference": [
+        477.17718670300917,
+        959.0068123454555,
+        431.0464693628685
+      ],
+      "holdout_points": 46,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.2,
+      "train_seed": 20411,
+      "holdout_seed": 20412,
+      "method": "factorial_5d_constraint",
+      "train_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        359.20539113572374
+      ],
+      "reference": [
+        477.17718670300917,
+        959.0068123454555,
+        431.0464693628685
+      ],
+      "holdout_points": 60,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.2,
+      "train_seed": 20412,
+      "holdout_seed": 20411,
+      "method": "factorial_2d_pareto",
+      "train_maxima": [
+        392.1088484307889,
+        799.1723436212128,
+        362.19798442862657
+      ],
+      "reference": [
+        470.53061811694664,
+        959.0068123454553,
+        434.63758131435185
+      ],
+      "holdout_points": 54,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.2,
+      "train_seed": 20412,
+      "holdout_seed": 20411,
+      "method": "factorial_2d_constraint",
+      "train_maxima": [
+        392.1088484307889,
+        799.1723436212128,
+        362.19798442862657
+      ],
+      "reference": [
+        470.53061811694664,
+        959.0068123454553,
+        434.63758131435185
+      ],
+      "holdout_points": 59,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.2,
+      "train_seed": 20412,
+      "holdout_seed": 20411,
+      "method": "factorial_5d_pareto",
+      "train_maxima": [
+        392.1088484307889,
+        799.1723436212128,
+        362.19798442862657
+      ],
+      "reference": [
+        470.53061811694664,
+        959.0068123454553,
+        434.63758131435185
+      ],
+      "holdout_points": 60,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.2,
+      "train_seed": 20412,
+      "holdout_seed": 20411,
+      "method": "factorial_5d_constraint",
+      "train_maxima": [
+        392.1088484307889,
+        799.1723436212128,
+        362.19798442862657
+      ],
+      "reference": [
+        470.53061811694664,
+        959.0068123454553,
+        434.63758131435185
+      ],
+      "holdout_points": 59,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.5,
+      "train_seed": 20411,
+      "holdout_seed": 20412,
+      "method": "factorial_2d_pareto",
+      "train_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        359.20539113572374
+      ],
+      "reference": [
+        596.4714833787615,
+        1198.7585154318194,
+        538.8080867035856
+      ],
+      "holdout_points": 36,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.5,
+      "train_seed": 20411,
+      "holdout_seed": 20412,
+      "method": "factorial_2d_constraint",
+      "train_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        359.20539113572374
+      ],
+      "reference": [
+        596.4714833787615,
+        1198.7585154318194,
+        538.8080867035856
+      ],
+      "holdout_points": 52,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.5,
+      "train_seed": 20411,
+      "holdout_seed": 20412,
+      "method": "factorial_5d_pareto",
+      "train_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        359.20539113572374
+      ],
+      "reference": [
+        596.4714833787615,
+        1198.7585154318194,
+        538.8080867035856
+      ],
+      "holdout_points": 46,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.5,
+      "train_seed": 20411,
+      "holdout_seed": 20412,
+      "method": "factorial_5d_constraint",
+      "train_maxima": [
+        397.647655585841,
+        799.1723436212129,
+        359.20539113572374
+      ],
+      "reference": [
+        596.4714833787615,
+        1198.7585154318194,
+        538.8080867035856
+      ],
+      "holdout_points": 60,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.5,
+      "train_seed": 20412,
+      "holdout_seed": 20411,
+      "method": "factorial_2d_pareto",
+      "train_maxima": [
+        392.1088484307889,
+        799.1723436212128,
+        362.19798442862657
+      ],
+      "reference": [
+        588.1632726461834,
+        1198.7585154318192,
+        543.2969766429399
+      ],
+      "holdout_points": 54,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.5,
+      "train_seed": 20412,
+      "holdout_seed": 20411,
+      "method": "factorial_2d_constraint",
+      "train_maxima": [
+        392.1088484307889,
+        799.1723436212128,
+        362.19798442862657
+      ],
+      "reference": [
+        588.1632726461834,
+        1198.7585154318192,
+        543.2969766429399
+      ],
+      "holdout_points": 59,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.5,
+      "train_seed": 20412,
+      "holdout_seed": 20411,
+      "method": "factorial_5d_pareto",
+      "train_maxima": [
+        392.1088484307889,
+        799.1723436212128,
+        362.19798442862657
+      ],
+      "reference": [
+        588.1632726461834,
+        1198.7585154318192,
+        543.2969766429399
+      ],
+      "holdout_points": 60,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "margin": 0.5,
+      "train_seed": 20412,
+      "holdout_seed": 20411,
+      "method": "factorial_5d_constraint",
+      "train_maxima": [
+        392.1088484307889,
+        799.1723436212128,
+        362.19798442862657
+      ],
+      "reference": [
+        588.1632726461834,
+        1198.7585154318192,
+        543.2969766429399
+      ],
+      "holdout_points": 59,
+      "points_outside": 0,
+      "outside_by_axis": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "calibracao_2x2_20411_20261128\\a2-16\\factorial_2d_pareto\\seed_20411_results.json",
+      "sha256": "655e7078bb2ff4dca346cf42da289558f46f4b8852b2c64afc1432346bdbd2b6"
+    },
+    {
+      "path": "calibracao_2x2_20411_20261128\\a2-16\\factorial_2d_pareto\\seed_20411_neutral_evaluated.json",
+      "sha256": "18a9cf8e5e75129fb39e73b09e2e0fe10a53d36e06e4e90313c29ce479145f96"
+    },
+    {
+      "path": "calibracao_2x2_20411_20261128\\a2-16\\factorial_2d_constraint\\seed_20411_results.json",
+      "sha256": "817e1b493fee646ab1abee0c51de13088a64ab4a74051748d45b01f18a6af9e6"
+    },
+    {
+      "path": "calibracao_2x2_20411_20261128\\a2-16\\factorial_2d_constraint\\seed_20411_neutral_evaluated.json",
+      "sha256": "259dea946c7306b5e3a006726448ff42bca3b4988821dbf80e347cb1f5ee28a7"
+    },
+    {
+      "path": "calibracao_2x2_20411_20261128\\a2-16\\factorial_5d_pareto\\seed_20411_results.json",
+      "sha256": "022d816fba1f5ec54919afc1166c5a484f738cf1914c23f2d785b3bb25c6d8ba"
+    },
+    {
+      "path": "calibracao_2x2_20411_20261128\\a2-16\\factorial_5d_pareto\\seed_20411_neutral_evaluated.json",
+      "sha256": "da611eafd72739aa47bffccfa286daa0bda4f0183f2a67c98e10e6d2c4c708d5"
+    },
+    {
+      "path": "calibracao_2x2_20411_20261128\\a2-16\\factorial_5d_constraint\\seed_20411_results.json",
+      "sha256": "1dfc2857fffaf34726eca95d6bcc2a29a649fc64c581198c2c01fecffdc698c8"
+    },
+    {
+      "path": "calibracao_2x2_20411_20261128\\a2-16\\factorial_5d_constraint\\seed_20411_neutral_evaluated.json",
+      "sha256": "fa491a7111529155fb4224346a1214130d35908b2c007b997aea5a69ce9ee18a"
+    },
+    {
+      "path": "calibracao_2x2_20412_20261128\\a2-16\\factorial_2d_pareto\\seed_20412_results.json",
+      "sha256": "2ea7dcb56722c3fe4b29b99d5ed51d9133ea62177d1d825079d7dc24004c23e3"
+    },
+    {
+      "path": "calibracao_2x2_20412_20261128\\a2-16\\factorial_2d_pareto\\seed_20412_neutral_evaluated.json",
+      "sha256": "5c9743ac1f58664554c7a05e8e825cc9858af783522bdd1b303eb4ca539050c3"
+    },
+    {
+      "path": "calibracao_2x2_20412_20261128\\a2-16\\factorial_2d_constraint\\seed_20412_results.json",
+      "sha256": "ab5c21a04b2adc022fced764ce844c8c57cf2ee8e2c98324be5740f1458fed2a"
+    },
+    {
+      "path": "calibracao_2x2_20412_20261128\\a2-16\\factorial_2d_constraint\\seed_20412_neutral_evaluated.json",
+      "sha256": "ce479ce50bf125ba00ee4d2e53aa26b60858ac6384266ce7192ce528a28188dd"
+    },
+    {
+      "path": "calibracao_2x2_20412_20261128\\a2-16\\factorial_5d_pareto\\seed_20412_results.json",
+      "sha256": "7114ff513d9ad9118f5e7a692044048a9e24dbd3522cf7611de3e9ba2ae7a70b"
+    },
+    {
+      "path": "calibracao_2x2_20412_20261128\\a2-16\\factorial_5d_pareto\\seed_20412_neutral_evaluated.json",
+      "sha256": "344e43d350a382012c8d51f51da011223dcd6f8a06a2c322be95f288659f19bf"
+    },
+    {
+      "path": "calibracao_2x2_20412_20261128\\a2-16\\factorial_5d_constraint\\seed_20412_results.json",
+      "sha256": "0703028b01339a004a9e353fe2925d49d467cfadfabe295e360eee29558afb4a"
+    },
+    {
+      "path": "calibracao_2x2_20412_20261128\\a2-16\\factorial_5d_constraint\\seed_20412_neutral_evaluated.json",
+      "sha256": "083d569f4f9eb4d9e71b3b95c9c274a5fad18406dffdb19496451a9bbf4f1d5a"
+    }
+  ],
+  "limits": [
+    "Only two calibration seeds and one instance; holdouts are exploratory, not confirmation.",
+    "Sidecars contain feasible points as judged internally; representative routes were independently validated separately.",
+    "Different route variants can share a triple; counts are unique triples not all evaluations.",
+    "Margins 20% and 50% are sensitivity examples, not justified final choices.",
+    "Do not silently clip out-of-bounds points; a future protocol must predefine handling.",
+    "These data cannot justify other instances, budgets, or a confirmatory hypervolume reference."
+  ]
+}

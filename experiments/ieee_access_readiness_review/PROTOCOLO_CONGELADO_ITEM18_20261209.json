@@ -1,0 +1,141 @@
+{
+ "utc": "2026-12-10T10:11:13.974331+00:00",
+ "status": "frozen_before_data_local_hashes_not_independent_preregistration",
+ "item": "Péricles item 18: more Cordeau instances and tight time windows",
+ "decisions": "Scope chosen by the author on 8/12 (PROPOSTA_ITENS15A18_20261208.md §7); proposal accepted by the author; after the pilot, the author accepted on 10/12 (\"Aceito as duas\") F2 = tw15 variants and keeping b2-20/b3-30 with the reserve box; not an approval by Péricles",
+ "grid": {
+  "f1_instances": [
+   "a2-20",
+   "b2-20",
+   "a3-30",
+   "b3-30",
+   "a5-40",
+   "b5-40"
+  ],
+  "f2_variants": [
+   "a2-16-tw15",
+   "a3-24-tw15",
+   "a4-32-tw15",
+   "b2-16-tw15",
+   "b3-24-tw15",
+   "b4-32-tw15"
+  ],
+  "seeds": [
+   48001,
+   48002,
+   48003,
+   48004,
+   48005,
+   48006,
+   48007,
+   48008,
+   48009,
+   48010,
+   48011,
+   48012,
+   48013,
+   48014,
+   48015,
+   48016,
+   48017,
+   48018,
+   48019,
+   48020,
+   48021,
+   48022,
+   48023,
+   48024,
+   48025,
+   48026,
+   48027,
+   48028,
+   48029,
+   48030
+  ],
+  "max_evaluations": 1000,
+  "methods": [
+   "heuristic_sampling",
+   "factorial_2d_constraint"
+  ],
+  "pinned_logical_cpus": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "jobs": 720,
+  "machine": "12th Gen Intel Core i7-12700H (6 performance cores with 2 threads each, 8 efficiency cores)"
+ },
+ "analysis": {
+  "comparison": "item 10: heuristic_sampling (left) vs factorial_2d_constraint (right)",
+  "metric": "primary HV (50% box) of distinct feasible (distance, total time, waiting) points",
+  "hv_rule": "points outside the box excluded and counted (items 11 and 16); empty run has HV 0; reserve box for an instance without pilot points: per-axis maxima of all its campaign points, both methods pooled, same margins",
+  "test": "exact two-sided paired Wilcoxon, Holm within F1 and within F2, alpha 0.05",
+  "not_evaluable": "any of the 60 runs missing or inconsistent -> p = 1, family size kept",
+  "descriptive": "paired percentile bootstrap of the median difference (10000, seed 48999), quartiles, sensitivity box, outside counts, feasible candidates, best distance, time",
+  "caveats": [
+   "non-significance is not equivalence; no TOST",
+   "pairing by seed is nominal",
+   "boxes fixed from a 2-seed exploratory pilot",
+   "F2 instances are synthetic, derived from Cordeau by a stated rule; not benchmarks"
+  ],
+  "script": "experiments/ieee_access_readiness_review/analisar_item18_20261209.py",
+  "run_once": true
+ },
+ "pilot": "piloto_item18_20261209 (seeds 47001-47002) is exploratory, used only for the boxes and cost",
+ "reserve_box_instances": [
+  "b2-20",
+  "b3-30"
+ ],
+ "feasibility_findings": {
+  "decoder_no_feasible_in_pilot": [
+   "b2-20",
+   "b3-30"
+  ],
+  "b2-20_exact_optimum_audited": 332.6382491669241,
+  "tw0_proved_infeasible": [
+   "b2-16-tw0",
+   "b3-24-tw0"
+  ],
+  "verification": "experiments/ieee_access_readiness_review/verificacao_janelas_item18_20261209/resumo.json"
+ },
+ "artifacts_sha256": {
+  "experiments/ieee_access_readiness_review/executar_item18_20261209.py": "5999e0779da7571765cc0f30a6134a30f7e5f6d0d3b46f344bbeedf41a7f0b3f",
+  "experiments/ieee_access_readiness_review/lancar_item18_20261209.py": "ef4f95c86c4fa88973469131888c46ae61c7ec9741f32318c2370a04e433ba04",
+  "experiments/ieee_access_readiness_review/analisar_item18_20261209.py": "44413eb1bab85634b39842ea261178ba62909896bec9f72a55b1cd4c28919de4",
+  "experiments/ieee_access_readiness_review/fixar_caixas_item18_20261209.py": "59833935810d4db7affd4d9f810cc8a333926bb21e3502d0a3369527e15c44d5",
+  "experiments/ieee_access_readiness_review/gerar_janelas_apertadas_item18_20261209.py": "21136a204989c68ae2c110a94a4842c523cd48c1cc8edc92ad91e2edfe541a2d",
+  "experiments/ieee_access_readiness_review/verificar_janelas_item18_20261209.py": "9ec124d5c8e1415ef30d1185d13d09a7840cc6b7615b84236c9b9d7bc9bf107a",
+  "experiments/ieee_access_readiness_review/test_item18_20261209.py": "aa29da55970afd9315350f9eefb5df246fbb209fb3ca9db6f34b8d85707de4b2",
+  "experiments/ieee_access_readiness_review/verificacao_janelas_item18_20261209/resumo.json": "f865a25e1996a120b91e052c68fadbb97d9ff68bc2e2ede96c4554819cc74dc5",
+  "experiments/ieee_access_readiness_review/referencias_item18_20261209.json": "e3bf963c5bd877e60eafb22c31c15f74d9e21ad7c5960d686f0a0ea30ed3c6e0",
+  "experiments/ieee_access_readiness_review/PROTOCOLO_PROPOSTO_ITEM18_20261209.md": "f94f65334e71bd649f3697921879b5d147496e59ca0660e9dd053c667dd50dca",
+  "experiments/ieee_access_readiness_review/formulacoes_item16_20261208.py": "3c38fd1920430c5784603ca232cb12e42bb687adb76bed2a97bd8ab858f28b5c",
+  "experiments/ieee_access_readiness_review/amostragem_heuristica_item10_20261207.py": "7782138577809bf4765c909c3cc624bc7688439056179b1e98e50f2a58a5297b",
+  "experiments/ieee_access_readiness_review/kpd_tempo_item11_20261208.py": "24043480e2729e238b9785addb8388732d2a0a6da188a2691e00b1da5d8ee4d2",
+  "experiments/ieee_access_readiness_review/neutral_hypervolume.py": "a6fbe0ff420350c2b500a991116a76fc1e980ca301f775adad5e8765c42ddfc3",
+  "experiments/ieee_access_readiness_review/paired_analysis_guard.py": "0a2a6ebd08dff37d1eed006bb17b4e4665914eab81e58df4da7c9998114d9c63",
+  "experiments/article_vrppdtw/run_ablation_study.py": "1255c0f3641845ef26fe03e684895c75c56ca7d87804d4efc51155ab0e3e712c",
+  "nsga2_v6_advanced.py": "a5a391a82b6dc858556fb4ea9b2d3f7f3b8cef8957a03e99612ef138e6d8e2e6",
+  "decodificador_v3.py": "b8cf955085dbea4b7fb67c1e88bc036c3f6433a5787cc90a0e381c17080f3a46",
+  "src/route_schedule_optimizer.py": "f24a588a46e16a24f4c48b386881cdbde9c8ff6ef14bd4da494369265519d738",
+  "src/independent_route_validator.py": "46a1114d507de716dcd33e5f87e6cba0cc1b0b0bb65cc6b658bdfa5cba2403a0",
+  "src/instance_readers/cordeau_reader.py": "0c6fa3b3bbf1bfec0c990450a3485fdf7f5a1dd6d413a978412796aa48c0b2bd",
+  "src/problem_instance.py": "b0b02dda6337628c3a58121b99a94fbc5a45df1e9c2fac7725be4205757c0a96",
+  "benchmarks/cordeau_darp/janelas_apertadas_20261209/manifesto_geracao.json": "28e88770eeac78884c222392de9ec58de76399637958b67fd44dda175669da05",
+  "benchmarks/cordeau_darp/official/a2-20": "a8c620b52945e37a4e6b43e0bf2f370bda51952fee9f6ab65974ae1626105e6c",
+  "benchmarks/cordeau_darp/official/b2-20": "f23fd426fa61811a27ca30f610bc5257f8db2822cdc2bdfe35361af6fd0b9d98",
+  "benchmarks/cordeau_darp/official/a3-30": "e6d3f96878fe7704e918f2905ec44552089cfb8e043ae27a0326de8ce524aaf3",
+  "benchmarks/cordeau_darp/official/b3-30": "39be38c90779b12a6c440d36fbe9d36d3b81dac00540e83f2674efe8aa5a28e5",
+  "benchmarks/cordeau_darp/official/a5-40": "0c7a85a05887def26f2c4511c315ebafe628c8c0ef5fe13f0336ca7deff1561e",
+  "benchmarks/cordeau_darp/official/b5-40": "f3562d8cdc0393634338231e599c4e8f022e5b753701df59989f9034ab54ff5f",
+  "benchmarks/cordeau_darp/janelas_apertadas_20261209/a2-16-tw15": "b32159bb32b951a862cffabc122ff4ca0a2a708c6c24c5cd011358cb9a0dbc29",
+  "benchmarks/cordeau_darp/janelas_apertadas_20261209/a3-24-tw15": "8a65f522ccf8ee9bdc98f353856cf48517af256cfd1949217802af94881cda2e",
+  "benchmarks/cordeau_darp/janelas_apertadas_20261209/a4-32-tw15": "9cf53abc8645706c835f19b1f5fd06558720c75486a4aa7f7919562a9e4d8ad2",
+  "benchmarks/cordeau_darp/janelas_apertadas_20261209/b2-16-tw15": "1c22779df45ea4585e34822e595aa504991ae6418b15268e3c8bf929ff859e7c",
+  "benchmarks/cordeau_darp/janelas_apertadas_20261209/b3-24-tw15": "a36ae9d399816fa15f8077c900725affcf55f71399a8b7277df651cfc0b0d1cd",
+  "benchmarks/cordeau_darp/janelas_apertadas_20261209/b4-32-tw15": "e1facf76fa9ddbfe2f5405b51933a5e602091bce379935db1d322a161fae2fa9"
+ }
+}

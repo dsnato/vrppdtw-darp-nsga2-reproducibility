@@ -1,0 +1,31 @@
+{
+  "canonical_dir": "experiments\\final_candidate\\current_confirmatory_30seeds\\combined_analysis",
+  "regenerated_dir": "experiments\\reproducibility_audit\\regenerated_confirmatory",
+  "all_identical": true,
+  "artifacts": [
+    {
+      "artifact": "runs.csv",
+      "canonical_sha256": "cdef6f21e6ac94be8fa54f7ec6d0f0452b2c2d31c6b021e6ad7c374ffb02126c",
+      "regenerated_sha256": "cdef6f21e6ac94be8fa54f7ec6d0f0452b2c2d31c6b021e6ad7c374ffb02126c",
+      "identical": true
+    },
+    {
+      "artifact": "statistics.csv",
+      "canonical_sha256": "56dfc1e769a4f6b63401da2c12a02bf810e1b57240a113979268da7e4f6d19a8",
+      "regenerated_sha256": "56dfc1e769a4f6b63401da2c12a02bf810e1b57240a113979268da7e4f6d19a8",
+      "identical": true
+    },
+    {
+      "artifact": "statistics.json",
+      "canonical_sha256": "80b1248ce57a42fca67f5fd47097beb049241d92ed2434957f80d63c6c14ef8a",
+      "regenerated_sha256": "80b1248ce57a42fca67f5fd47097beb049241d92ed2434957f80d63c6c14ef8a",
+      "identical": true
+    },
+    {
+      "artifact": "STATISTICAL_REPORT.md",
+      "canonical_sha256": "42fe256132e5d3d4dd3e7737626de1f0d091f70b9d73a6c1be48fb7f38a3d3b1",
+      "regenerated_sha256": "42fe256132e5d3d4dd3e7737626de1f0d091f70b9d73a6c1be48fb7f38a3d3b1",
+      "identical": true
+    }
+  ]
+}

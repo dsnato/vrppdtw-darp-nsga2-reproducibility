@@ -1,0 +1,76 @@
+{
+ "source": "current pipeline",
+ "methods": [
+  "factorial_2d_constraint",
+  "factorial_3d_constraint"
+ ],
+ "seeds": [
+  45001
+ ],
+ "evaluations": 1000,
+ "cross_check": {
+  "candidates": 838,
+  "distance_mismatch": 0,
+  "model_infeasible": 0,
+  "model_inconvenience_above_decoder": 0,
+  "max_decoder_minus_model_inconvenience": 119.99999999999973
+ },
+ "feasible_rescheduled": 838,
+ "nondominated": [
+  {
+   "routes": [
+    [
+     0,
+     10,
+     26,
+     6,
+     22,
+     5,
+     21,
+     4,
+     20,
+     14,
+     30,
+     15,
+     31,
+     13,
+     29,
+     9,
+     25,
+     8,
+     24,
+     2,
+     18,
+     7,
+     23,
+     33
+    ],
+    [
+     0,
+     12,
+     28,
+     11,
+     27,
+     3,
+     19,
+     16,
+     32,
+     1,
+     17,
+     33
+    ]
+   ],
+   "distance": 17.305899999999998,
+   "inconvenience": 3.7114755713218983e-13,
+   "decoder_inconvenience": 117.8833000000001,
+   "method": "factorial_2d_constraint",
+   "seed": 45001
+  }
+ ],
+ "instance": "instances/v9_ufrpe.txt",
+ "instance_sha256": "6f52c60b70541bd6b94c397d81db18a5ecadd69a7fd56e83af8a721eb05adf25",
+ "history_glob": null,
+ "wall_seconds": 227.97772740000073,
+ "module_sha256": "b51fac515cd4f246398cc52fe720853f40e4f3a2d78783667a6de53587221bb8",
+ "use": "warm starts only; routes rescheduled by the fixed-route model; never front points"
+}

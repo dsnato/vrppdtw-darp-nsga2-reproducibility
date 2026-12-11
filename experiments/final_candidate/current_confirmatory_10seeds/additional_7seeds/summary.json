@@ -1,0 +1,122 @@
+[
+  {
+    "instance": "a2-16",
+    "method": "baseline_5obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 322.28989610018544,
+    "median_qos": 110.36465589571698,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 7.415244800038636
+  },
+  {
+    "instance": "a2-16",
+    "method": "constraint_2obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 322.28989610018544,
+    "median_qos": 102.53648747331512,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 7.28244229988195
+  },
+  {
+    "instance": "a3-24",
+    "method": "baseline_5obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 418.08145244115474,
+    "median_qos": 176.1763999128824,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 12.84499719995074
+  },
+  {
+    "instance": "a3-24",
+    "method": "constraint_2obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 405.7648286253792,
+    "median_qos": 151.03132632789485,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 12.186489700106904
+  },
+  {
+    "instance": "a4-32",
+    "method": "baseline_5obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 604.0412353348509,
+    "median_qos": 251.98755977207463,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 22.23426409997046
+  },
+  {
+    "instance": "a4-32",
+    "method": "constraint_2obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 603.1037497203168,
+    "median_qos": 195.0299406558246,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 22.08493290003389
+  },
+  {
+    "instance": "b2-16",
+    "method": "baseline_5obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 336.3863481386926,
+    "median_qos": 141.17091419266714,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 7.503294100053608
+  },
+  {
+    "instance": "b2-16",
+    "method": "constraint_2obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 333.4098310311532,
+    "median_qos": 128.31027131252185,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 7.304601099807769
+  },
+  {
+    "instance": "b3-24",
+    "method": "baseline_5obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 443.9899900832339,
+    "median_qos": 177.5775123727455,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 12.206247499911115
+  },
+  {
+    "instance": "b3-24",
+    "method": "constraint_2obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 435.81240896933673,
+    "median_qos": 161.6690512640758,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 11.93329060007818
+  },
+  {
+    "instance": "b4-32",
+    "method": "baseline_5obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 622.3704064985795,
+    "median_qos": 198.86951334296,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 24.25845229998231
+  },
+  {
+    "instance": "b4-32",
+    "method": "constraint_2obj",
+    "runs": 7,
+    "feasible_runs": 7,
+    "median_distance": 600.2625379287482,
+    "median_qos": 187.3903795985508,
+    "median_evaluations": 100,
+    "median_runtime_seconds": 23.003808700013906
+  }
+]

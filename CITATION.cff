@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated article (manuscript submitted to IEEE Access) and this package."
+title: "Reproducibility package: Multiobjective Optimization for VRPPDTW/DARP: Validation on Cordeau Instances and an Applied UFRPE Campus Study"
+type: software
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+authors:
+  - family-names: Samico
+    given-names: Renato
+    affiliation: "Federal Rural University of Pernambuco (UFRPE)"
+    orcid: "https://orcid.org/0009-0005-1654-2263"
+  - family-names: Garrozi
+    given-names: Cícero
+    affiliation: "Federal Rural University of Pernambuco (UFRPE)"
+    orcid: "https://orcid.org/0000-0002-8838-2386"
+  - family-names: Miranda
+    given-names: Péricles
+    affiliation: "Department of Computing, Federal Rural University of Pernambuco (UFRPE)"
+    orcid: "https://orcid.org/0000-0002-5767-7544"
+keywords:
+  - dial-a-ride problem
+  - VRPPDTW
+  - NSGA-II
+  - multiobjective optimization
+  - reproducibility

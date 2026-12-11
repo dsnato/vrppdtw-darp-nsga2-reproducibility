@@ -1,0 +1,36 @@
+{
+  "status": "verified_read_only",
+  "runs_checked": 900,
+  "by_method": {
+    "factorial_2d_constraint": 180,
+    "factorial_5d_constraint": 180,
+    "factorial_2d_pareto": 180,
+    "random": 180,
+    "factorial_5d_pareto": 180
+  },
+  "problems": [],
+  "parameter_sets_seen": {
+    "('factorial', 20, 100, 0, 8, False)": 720,
+    "('random', 20, 1000, 100000)": 180
+  },
+  "output_dirs_created": [],
+  "claims_unchanged": true,
+  "master_sha256": "8a579bd847fea02ea073264238d9db4a5173ec84f5376693bcecdb67192415fb",
+  "limitations": [
+    "Preflight checks bytes at check time only (TOCTOU remains).",
+    "No run executed; runtime behaviour, timeout and resources untested at scale.",
+    "Local hashes; not independent preregistration."
+  ],
+  "master_sha256_expected_match": true,
+  "campaign_sessions_dir_exists": false,
+  "claims_count": 95,
+  "claims_unchanged_total": true,
+  "campaign_identities_already_claimed": [],
+  "claims_unreadable_as_json": [],
+  "interpreter": {
+    "executable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "note": "Re-verification at review time; not a freeze and not independent preregistration."
+}

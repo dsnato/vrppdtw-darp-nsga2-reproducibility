@@ -1,0 +1,183 @@
+{
+  "status": "proposal_not_frozen",
+  "objectives": [
+    "distance",
+    "total_time",
+    "waiting_time"
+  ],
+  "instances": {
+    "a2-16": {
+      "proposed_primary_50_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          596.4714833787615,
+          1198.7585154318194,
+          543.2969766429399
+        ]
+      },
+      "proposed_sensitivity_20_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          477.17718670300917,
+          959.0068123454555,
+          434.63758131435185
+        ]
+      },
+      "source": "limites_neutros_exploratorios_20411_20412_20261128.json",
+      "source_sha256": "04890c8f500da9ad0ec7d47a65d595f2bd16a5946f6d683a0ce39074daa3a618"
+    },
+    "a3-24": {
+      "proposed_primary_50_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          741.1236129573889,
+          1870.1680256273198,
+          979.2909552665838
+        ]
+      },
+      "proposed_sensitivity_20_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          592.8988903659111,
+          1496.1344205018559,
+          783.432764213267
+        ]
+      },
+      "source": "calibracao_intermediarias_20541_auditoria_20261130.json",
+      "source_sha256": "ebb9fdcd1015de51178e74a9e73979c3e7745fe8fda25576326ae6ac8832d189"
+    },
+    "a4-32": {
+      "proposed_primary_50_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          1079.3363752058776,
+          2349.442297445482,
+          1063.9091311814336
+        ]
+      },
+      "proposed_sensitivity_20_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          863.4691001647021,
+          1879.5538379563855,
+          851.1273049451469
+        ]
+      },
+      "source": "calibracao_2x2_a4_20431_auditoria_20261129.json",
+      "source_sha256": "64daa508f1edd03bbe16deb509cadf002c5b4a8297aeb9b3cff557974a7431d4"
+    },
+    "b2-16": {
+      "proposed_primary_50_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          555.3393167649297,
+          1258.493186310554,
+          576.9026854007857
+        ]
+      },
+      "proposed_sensitivity_20_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          444.27145341194375,
+          1006.7945490484431,
+          461.52214832062856
+        ]
+      },
+      "source": "calibracao_2x2_b2_20491_auditoria_20261129.json",
+      "source_sha256": "3897db3d4682e3530618e717d80d696ab3a3055b92ac0391351497362dccd29a"
+    },
+    "b3-24": {
+      "proposed_primary_50_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          766.9774369631064,
+          1842.637677636561,
+          887.1908896842106
+        ]
+      },
+      "proposed_sensitivity_20_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          613.5819495704851,
+          1474.1101421092487,
+          709.7527117473684
+        ]
+      },
+      "source": "calibracao_intermediarias_20541_auditoria_20261130.json",
+      "source_sha256": "ebb9fdcd1015de51178e74a9e73979c3e7745fe8fda25576326ae6ac8832d189"
+    },
+    "b4-32": {
+      "proposed_primary_50_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          1081.384882635566,
+          2605.9778337936787,
+          1285.6039120322616
+        ]
+      },
+      "proposed_sensitivity_20_percent": {
+        "lower": [
+          0,
+          0,
+          0
+        ],
+        "reference": [
+          865.1079061084529,
+          2084.782267034943,
+          1028.4831296258094
+        ]
+      },
+      "source": "calibracao_2x2_b4_20501_auditoria_20261129.json",
+      "source_sha256": "f72efb8efeec370f5143aecf558af633d9c6e3b980b579b43cb95c03fff4648e"
+    }
+  },
+  "limitations": [
+    "Existing exploratory data already observed; not an independent registration.",
+    "50% primary and 20% sensitivity are proposals, not demonstrated future coverage.",
+    "Source hashes establish matching bytes, not semantic equivalence or prior provenance."
+  ]
+}

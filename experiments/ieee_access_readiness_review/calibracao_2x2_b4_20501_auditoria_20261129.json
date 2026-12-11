@@ -1,0 +1,96 @@
+{
+  "status": "exploratory_not_frozen",
+  "instance": "b4-32",
+  "protocol": "PROTOCOLO_CALIBRACAO_B4_20501_20261129.md",
+  "input_sha256": {
+    "benchmarks/cordeau_darp/official/b4-32": "b5dd35c25e948f35a81356047c3e1391339a365ed9f01ad0e537c810735eff3f",
+    "decodificador_v3.py": "b8cf955085dbea4b7fb67c1e88bc036c3f6433a5787cc90a0e381c17080f3a46",
+    "src/independent_route_validator.py": "46a1114d507de716dcd33e5f87e6cba0cc1b0b0bb65cc6b658bdfa5cba2403a0"
+  },
+  "records": [
+    {
+      "method": "factorial_2d_pareto",
+      "evaluations": 100,
+      "feasible_candidates": 54,
+      "representatives_validated": 48,
+      "runtime_seconds": 22.406,
+      "cpu_seconds": 21.9375,
+      "fingerprint": "3a6847de0d4d79c5b1a98dd747da29354f193cfa0a5d164645f9bf13895cab03",
+      "result_sha256": "15f9a02f8c58e529435776dea1234a32d51ba6f904a54e2bad251faf55b0b73b",
+      "sidecar_sha256": "064ca598c10d1d606ac3d395fa36cbf05c1539c91eabfc70e0ee32169eecda35"
+    },
+    {
+      "method": "factorial_2d_constraint",
+      "evaluations": 100,
+      "feasible_candidates": 71,
+      "representatives_validated": 60,
+      "runtime_seconds": 22.3057,
+      "cpu_seconds": 21.7656,
+      "fingerprint": "d57752eb940060658e19d3d39725cca65ec02cf6998ddd503d02e51e1e700a2e",
+      "result_sha256": "11290bd13252b17dfe41630ea98ab98a0a49f6f441061ad09618bbb2bb4b9dc5",
+      "sidecar_sha256": "d9eb8434cdb81a8a8dabeb402c7c6e185aaadf0c51423bff4dccddacec9acef8"
+    },
+    {
+      "method": "factorial_5d_pareto",
+      "evaluations": 100,
+      "feasible_candidates": 65,
+      "representatives_validated": 63,
+      "runtime_seconds": 28.3053,
+      "cpu_seconds": 27.125,
+      "fingerprint": "e6d4018185768243be78bfd6cb7aa935cdd0a7ad6798fa6bd3637ae0387327ac",
+      "result_sha256": "80b24d30cb730573752b64bcee59a8601b194728745ee9b9c1cf9a9a669900bf",
+      "sidecar_sha256": "3c73d51fbff5e55fe8108a5ac2434e0318a312ebca56b376ce30743d18f38906"
+    },
+    {
+      "method": "factorial_5d_constraint",
+      "evaluations": 100,
+      "feasible_candidates": 68,
+      "representatives_validated": 57,
+      "runtime_seconds": 22.7062,
+      "cpu_seconds": 22.2656,
+      "fingerprint": "c45e5f0559bd1e9aad201ab8eadf25f9326637433ac3e184e462751322faaa1e",
+      "result_sha256": "cb03d16a8bb5dc2cc82435e81df862954baca56531618332d78918ab98779d59",
+      "sidecar_sha256": "d317b79a7811082816f2c53de43f782c644d35ae6ece315299a545ab6ca255cf"
+    }
+  ],
+  "calibration_maxima": [
+    720.9232550903774,
+    1737.3185558624523,
+    857.0692746881745
+  ],
+  "provisional_references": [
+    {
+      "margin": 0.2,
+      "lower": [
+        0,
+        0,
+        0
+      ],
+      "reference": [
+        865.1079061084529,
+        2084.782267034943,
+        1028.4831296258094
+      ]
+    },
+    {
+      "margin": 0.5,
+      "lower": [
+        0,
+        0,
+        0
+      ],
+      "reference": [
+        1081.384882635566,
+        2605.9778337936787,
+        1285.6039120322616
+      ]
+    }
+  ],
+  "limitations": [
+    "One instance and seed; not confirmatory.",
+    "One representative per objective triple validated.",
+    "Illustrative bounds have not been tested on independent seeds.",
+    "Internal runtime does not necessarily include process startup.",
+    "Same seed does not ensure identical random streams."
+  ]
+}

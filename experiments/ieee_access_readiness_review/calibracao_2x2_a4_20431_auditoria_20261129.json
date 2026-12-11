@@ -1,0 +1,97 @@
+{
+  "status": "exploratory_not_frozen",
+  "protocol": "PROTOCOLO_CALIBRACAO_A4_20431_20261129.md",
+  "instance_sha256": "e1404356dd5e437f5b6b4964a9a58afe433a49ad592931e82932e3c881413896",
+  "decoder_sha256": "b8cf955085dbea4b7fb67c1e88bc036c3f6433a5787cc90a0e381c17080f3a46",
+  "validator_sha256": "46a1114d507de716dcd33e5f87e6cba0cc1b0b0bb65cc6b658bdfa5cba2403a0",
+  "records": [
+    {
+      "method": "factorial_2d_pareto",
+      "evaluations": 100,
+      "feasible_candidates": 54,
+      "representatives_validated": 47,
+      "runtime_seconds": 23.8476,
+      "cpu_seconds": 23.3281,
+      "fingerprint": "d46aa6551c11cd997b730308d4172bf0da5a0e42d9681b26b452ac7c4cf4f829",
+      "result_sha256": "c9fb3e9b5ec9c4724b6e9ef43120b33e14c6b957f23b458fbbd155012cfb40b9",
+      "sidecar_sha256": "cec3fe0caacdb69a7a739272c43c20f0c45fad0bbcea393010de3ff3e9fdae87"
+    },
+    {
+      "method": "factorial_2d_constraint",
+      "evaluations": 100,
+      "feasible_candidates": 56,
+      "representatives_validated": 47,
+      "runtime_seconds": 20.5093,
+      "cpu_seconds": 20.2656,
+      "fingerprint": "71d8aef99324e3cf8b523370aebeddc607c60d7417090dd8988abd74a9d7127e",
+      "result_sha256": "edf5da383b68aca244dac836ab3d5de302d2d2cac901bf1c9747f34a291e3ec9",
+      "sidecar_sha256": "9dd2429916bb6e3430a30d3341e4ce5d89df8b92f2a18a9ff199e47dbf81fe8b"
+    },
+    {
+      "method": "factorial_5d_pareto",
+      "evaluations": 100,
+      "feasible_candidates": 41,
+      "representatives_validated": 40,
+      "runtime_seconds": 16.4134,
+      "cpu_seconds": 16.2656,
+      "fingerprint": "2e4a5d716116c13c1d18b567ed8d951d80d4e3dc2b5c4983b3eee08d90a3438f",
+      "result_sha256": "c54bcd8c44aecf6806577c293ce3792d33673a05b1dc539187caf0cea38995ba",
+      "sidecar_sha256": "aa2947382ab646563ebe93986037733002ae1f05d434e06a3bc8bee22a6b3c23"
+    },
+    {
+      "method": "factorial_5d_constraint",
+      "evaluations": 100,
+      "feasible_candidates": 54,
+      "representatives_validated": 45,
+      "runtime_seconds": 17.0442,
+      "cpu_seconds": 16.7188,
+      "fingerprint": "63358bdbc6e5c94b68f325f8f23e9aee65c1b5115f05b1ad5a8e2509d23a4eac",
+      "result_sha256": "347a54cfc6bc7d9ad87936f279d844246bc98cc5500df58748658ae8c852d2ce",
+      "sidecar_sha256": "602fd40440aaae3218a0123e6a99681b57228b415445a5b4101aede64faa3fed"
+    }
+  ],
+  "objective_names": [
+    "distancia",
+    "tempo_total",
+    "tempo_espera"
+  ],
+  "calibration_maxima": [
+    719.5575834705851,
+    1566.2948649636546,
+    709.2727541209557
+  ],
+  "provisional_references": [
+    {
+      "margin": 0.2,
+      "lower": [
+        0,
+        0,
+        0
+      ],
+      "reference": [
+        863.4691001647021,
+        1879.5538379563855,
+        851.1273049451469
+      ]
+    },
+    {
+      "margin": 0.5,
+      "lower": [
+        0,
+        0,
+        0
+      ],
+      "reference": [
+        1079.3363752058776,
+        2349.442297445482,
+        1063.9091311814336
+      ]
+    }
+  ],
+  "limitations": [
+    "One seed, one instance, 100 evaluations per cell: exploratory only.",
+    "Only one representative per objective triple was validated.",
+    "Margins are illustrative, not confirmatory; no holdout has been tested.",
+    "Timings do not necessarily include process startup or total orchestration."
+  ]
+}
