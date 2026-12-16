@@ -5,7 +5,7 @@
 Archived on Zenodo: version 1.0.0, doi:[10.5281/zenodo.25107524](https://doi.org/10.5281/zenodo.25107524); all versions, doi:[10.5281/zenodo.25107523](https://doi.org/10.5281/zenodo.25107523).
 
 This package accompanies the article *Multiobjective Optimization for VRPPDTW/DARP: Validation on Cordeau Instances
-and an Applied UFRPE Campus Study* (R. Samico, C. Garrozi, P. Miranda; manuscript submitted to IEEE Access). It contains
+and an Applied UFRPE Campus Study* (R. Samico, C. Garrozi, P. Miranda; The manuscript is currently in preparation and has not yet been submitted to IEEE Access.). It contains
 the code, instances, frozen protocols, analysis outputs, hash lists, and compressed raw data needed to inspect and
 re-run every experiment reported in the article.
 
